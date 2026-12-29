@@ -18611,6 +18611,7 @@ var package_default = {
     limits: "tsx src/checker/main.ts",
     bundle: "tsx scripts/build.ts",
     site: "tsx src/site/build.ts",
+    icons: "tsx scripts/icons.ts",
     "site:preview": "tsx scripts/preview.ts",
     mcp: "tsx src/mcp/server.ts",
     cli: "tsx src/cli/main.ts",
@@ -18620,11 +18621,12 @@ var package_default = {
     prepublishOnly: "npm run check"
   },
   devDependencies: {
-    "@fontsource-variable/plus-jakarta-sans": "^6.0.1",
+    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
     "@modelcontextprotocol/client": "^2.6.0",
     "@modelcontextprotocol/server": "^2.6.0",
     "@types/node": "^26.6.12",
     esbuild: "^0.28.2",
+    sharp: "^0.35.6",
     tsx: "^4.23.18",
     typescript: "^7.1.2",
     vitest: "^5.1.2",

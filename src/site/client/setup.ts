@@ -18,12 +18,10 @@ for (const group of document.querySelectorAll<HTMLElement>('[data-tabs]')) {
       select(tabs[(to + tabs.length) % tabs.length]!, true);
     });
   });
-  group.querySelector<HTMLElement>('[role=tablist]')!.hidden = false;
   select(tabs[0]!);
 }
 
 for (const button of document.querySelectorAll<HTMLButtonElement>('button[data-copy]')) {
-  button.hidden = false;
   const label = button.textContent;
   button.addEventListener('click', async () => {
     const text = document.getElementById(button.dataset.copy!)!.textContent ?? '';

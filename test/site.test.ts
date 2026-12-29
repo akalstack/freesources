@@ -1,6 +1,9 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { CATEGORIES, CATEGORY_IDS } from '../src/core/config.ts';
 import { buildDataset } from '../src/core/data.ts';
+import icons from '../src/site/icons.json';
 import { category, home, llmsTxt, offerPage, type Context } from '../src/site/pages.ts';
 
 const data = buildDataset();
@@ -25,8 +28,10 @@ describe('site', () => {
     const page = home(ctx());
     for (const o of data.offers) expect(page.split(`id="offer-${o.id}"`)).toHaveLength(2);
     const evil = { ...offer('neon-free'), name: '<img src=x onerror=alert(1)>' };
-    expect(offerPage(evil, ctx())).not.toContain('<img');
-    expect(home({ ...ctx(), offers: [evil] })).not.toContain('<img');
+    expect(offerPage(evil, ctx())).not.toContain('<img src=x');
+    expect(offerPage(evil, ctx())).toContain('&#60;img src=x');
+    expect(home({ ...ctx(), offers: [evil] })).not.toContain('<img src=x');
+    expect(home({ ...ctx(), offers: [evil] })).toContain('&#60;img src=x');
   });
   it('builds every page without leftovers', () => {
     const pages = [...data.offers.map((o) => offerPage(o, ctx())), ...CATEGORY_IDS.map((id) => category(id, ctx()))];
@@ -35,5 +40,21 @@ describe('site', () => {
   it('writes llms.txt with every offer', () => {
     const text = llmsTxt(ctx());
     for (const o of data.offers) expect(text).toContain(`/o/${o.id}/`);
+  });
+  it('serves provider icons locally and falls back to letters', () => {
+    for (const [provider, entry] of Object.entries(icons)) {
+      expect(existsSync(join('src/site/static/icons', entry.file)), `missing icon for ${provider}`).toBe(true);
+      expect(entry.from).toMatch(/^https:\/\//);
+    }
+    const page = home(ctx());
+    expect(page).toContain('icons/cloudflare.webp');
+    expect(page).toContain('class="logo letters" aria-hidden="true"');
+    expect(page).not.toMatch(/<img[^>]+src="https?:/);
+    expect(page).toContain('<symbol id="i-search"');
+  });
+  it('includes social preview and touch icon assets', () => {
+    expect(existsSync('src/site/static/og.png')).toBe(true);
+    expect(existsSync('src/site/static/apple-touch-icon.png')).toBe(true);
+    expect(existsSync('src/site/static/favicon.svg')).toBe(true);
   });
 });

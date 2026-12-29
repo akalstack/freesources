@@ -1,0 +1,267 @@
+{
+  "ActiveCampaign Postmark": {
+    "file": "activecampaign-postmark.webp",
+    "fills": true,
+    "from": "https://postmarkapp.com/images/apple-touch-icon.png"
+  },
+  "Amazon Web Services": {
+    "file": "amazon-web-services.webp",
+    "fills": true,
+    "from": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png"
+  },
+  "AssemblyAI": {
+    "file": "assemblyai.webp",
+    "from": "https://github.com/AssemblyAI.png?size=128"
+  },
+  "Backblaze": {
+    "file": "backblaze.webp",
+    "from": "https://cdn.prod.website-files.com/63d32de856f6323a43a277f2/64b1ab4daf31e414a481b056_Webclip.png"
+  },
+  "Better Stack": {
+    "file": "better-stack.webp",
+    "fills": true,
+    "from": "https://betterstack.com/assets/favicon-64296699.png"
+  },
+  "Brave": {
+    "file": "brave.webp",
+    "from": "https://brave.com/static-assets/images/cropped-brave_appicon_release-180x180.png"
+  },
+  "Brevo": {
+    "file": "brevo.webp",
+    "from": "https://corp-backend.brevo.com/wp-content/uploads/2025/07/Brevo_logo.svg"
+  },
+  "Cartesia": {
+    "file": "cartesia.webp",
+    "fills": true,
+    "from": "https://www.cartesia.ai/apple-touch-icon.png"
+  },
+  "Cerebras": {
+    "file": "cerebras.webp",
+    "from": "https://cdn.sanity.io/images/e4qjo92p/production/e7a55ae5ab7e2c4fdfd4e66a51f628d1f2f44207-967x967.png?w=512&h=512&fit=max&auto=format"
+  },
+  "CircleCI": {
+    "file": "circleci.webp",
+    "fills": true,
+    "from": "https://d2qm0z2kzhiwa.cloudfront.net/assets/apple-touch-icon-ae782d6339f660e1c51fe68f58d7f0bb.png"
+  },
+  "Clerk": {
+    "file": "clerk.webp",
+    "fills": true,
+    "from": "https://github.com/clerk.png?size=128"
+  },
+  "Cloudflare": {
+    "file": "cloudflare.webp",
+    "from": "https://cdn.simpleicons.org/cloudflare"
+  },
+  "Cockroach Labs": {
+    "file": "cockroach-labs.webp",
+    "from": "https://www.cockroachlabs.com/kit/brand/cockroachlabs-symbol-black.svg"
+  },
+  "Cohere": {
+    "file": "cohere.webp",
+    "from": "https://cohere.com/apple-touch-icon.png"
+  },
+  "Convex": {
+    "file": "convex.webp",
+    "from": "https://cdn.simpleicons.org/convex"
+  },
+  "Deepgram": {
+    "file": "deepgram.webp",
+    "fills": true,
+    "from": "https://deepgram.com/apple-icon.png?apple-icon.3lzbh04bm-n0p.png"
+  },
+  "Deno": {
+    "file": "deno.webp",
+    "from": "https://github.com/denoland.png?size=128"
+  },
+  "ElevenLabs": {
+    "file": "elevenlabs.webp",
+    "fills": true,
+    "from": "https://elevenlabs.io/apple-icon.png?6592732ab34b1d42"
+  },
+  "Exa": {
+    "file": "exa.webp",
+    "fills": true,
+    "from": "https://exa.ai/apple-touch-icon.png?v=2026-12-01"
+  },
+  "Firecrawl": {
+    "file": "firecrawl.webp",
+    "fills": true,
+    "from": "https://www.firecrawl.dev/favicon.png"
+  },
+  "Fly.io": {
+    "file": "fly-io.webp",
+    "fills": true,
+    "from": "https://fly.io/phx/ui/images/favicon/apple-touch-icon-3e4c9ce127b5cd6f5516638d4bbf1dd5.png?vsn=d"
+  },
+  "GitHub": {
+    "file": "github.webp",
+    "from": "https://github.githubassets.com/favicons/favicon.svg"
+  },
+  "GitLab": {
+    "file": "gitlab.webp",
+    "from": "https://about.gitlab.com/images/ico/favicon-192x192.png"
+  },
+  "Google": {
+    "file": "google.webp",
+    "from": "https://www.gstatic.com/marketing-cms/assets/images/33/52/d31eb4894f69969b24d075e0d33c/favicon.png=s180"
+  },
+  "Grafana Labs": {
+    "file": "grafana-labs.webp",
+    "fills": true,
+    "from": "https://grafana.com/mw/icons/apple-icon.png"
+  },
+  "Groq": {
+    "file": "groq.webp",
+    "fills": true,
+    "from": "https://groq.com/apple-touch-icon.png"
+  },
+  "Hugging Face": {
+    "file": "hugging-face.webp",
+    "from": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+  },
+  "Jina AI": {
+    "file": "jina-ai.webp",
+    "from": "https://jina.ai/icons/apple-icon-180x180.png"
+  },
+  "Kilo": {
+    "file": "kilo.webp",
+    "from": "https://kilo.ai/favicon/apple-touch-icon.png?v=3"
+  },
+  "Microsoft": {
+    "file": "microsoft.webp",
+    "from": "https://github.com/microsoft.png?size=128"
+  },
+  "Mistral AI": {
+    "file": "mistral-ai.webp",
+    "fills": true,
+    "from": "https://github.com/mistralai.png?size=128"
+  },
+  "Modal": {
+    "file": "modal.webp",
+    "fills": true,
+    "from": "https://modal.com/assets/apple-touch-icon.png"
+  },
+  "MongoDB": {
+    "file": "mongodb.webp",
+    "fills": true,
+    "from": "https://github.com/mongodb.png?size=128"
+  },
+  "Neon": {
+    "file": "neon.webp",
+    "fills": true,
+    "from": "https://neon.com/apple-touch-icon.png"
+  },
+  "Netlify": {
+    "file": "netlify.webp",
+    "fills": true,
+    "from": "https://www.netlify.com/favicon/v2/apple-touch-icon.png"
+  },
+  "NVIDIA": {
+    "file": "nvidia.webp",
+    "from": "https://github.com/NVIDIA.png?size=128"
+  },
+  "Okta": {
+    "file": "okta.webp",
+    "fills": true,
+    "from": "https://cdn.auth0.com/website/website/favicons/auth0-favicon-180.png"
+  },
+  "OpenCode": {
+    "file": "opencode.webp",
+    "fills": true,
+    "from": "https://opencode.ai/apple-touch-icon-v3.png"
+  },
+  "OpenRouter": {
+    "file": "openrouter.webp",
+    "fills": true,
+    "from": "https://openrouter.ai/apple-touch-icon.png"
+  },
+  "Oracle": {
+    "file": "oracle.webp",
+    "from": "https://github.com/oracle.png?size=128"
+  },
+  "OVHcloud": {
+    "file": "ovhcloud.webp",
+    "fills": true,
+    "from": "https://www.ovhcloud.com/apple-touch-icon.png"
+  },
+  "Pinecone": {
+    "file": "pinecone.webp",
+    "fills": true,
+    "from": "https://github.com/pinecone-io.png?size=128"
+  },
+  "PostHog": {
+    "file": "posthog.webp",
+    "fills": true,
+    "from": "https://posthog.com/icons/icon-48x48.png?v=b269535480be66be70f82b8086587ec6"
+  },
+  "Qdrant": {
+    "file": "qdrant.webp",
+    "fills": true,
+    "from": "https://qdrant.tech/favicon/apple-touch-icon.png"
+  },
+  "Railway": {
+    "file": "railway.webp",
+    "fills": true,
+    "from": "https://railway.com/apple-touch-icon.png"
+  },
+  "Render": {
+    "file": "render.webp",
+    "from": "https://render.com/icon.svg?icon.00d01gt742wgb.svg?dpl=3792e47acded"
+  },
+  "Resend": {
+    "file": "resend.webp",
+    "fills": true,
+    "from": "https://resend.com/static/favicons/favicon-marketing@57x57.png?v=1"
+  },
+  "Sentry": {
+    "file": "sentry.webp",
+    "fills": true,
+    "from": "https://github.com/getsentry.png?size=128"
+  },
+  "Sinch Mailgun": {
+    "file": "sinch-mailgun.webp",
+    "fills": true,
+    "from": "https://www.mailgun.com/wp-content/themes/simpletexting-theme-blank/assets/favicon/apple-touch-icon-180x180.png"
+  },
+  "Supabase": {
+    "file": "supabase.webp",
+    "fills": true,
+    "from": "https://supabase.com/favicon/apple-icon-180x180.png"
+  },
+  "Tavily": {
+    "file": "tavily.webp",
+    "fills": true,
+    "from": "https://www.tavily.com/apple-icon.png?apple-icon.2rsjznomrsf77.png"
+  },
+  "Tigris Data": {
+    "file": "tigris-data.webp",
+    "fills": true,
+    "from": "https://github.com/tigrisdata.png?size=128"
+  },
+  "Turso": {
+    "file": "turso.webp",
+    "fills": true,
+    "from": "https://github.com/tursodatabase.png?size=128"
+  },
+  "Upstash": {
+    "file": "upstash.webp",
+    "fills": true,
+    "from": "https://upstash.com/icons/apple-touch-icon.png"
+  },
+  "Vercel": {
+    "file": "vercel.webp",
+    "fills": true,
+    "from": "https://assets.vercel.com/image/upload/q_auto/front/favicon/vercel/apple-touch-icon-57x57.png"
+  },
+  "WorkOS": {
+    "file": "workos.webp",
+    "fills": true,
+    "from": "https://cdn.prod.website-files.com/621f54116cab10f6e9215d8b/621f549024eb2947f6f2f7f7_Favicon%20256x256.png"
+  },
+  "Z.ai": {
+    "file": "z-ai.webp",
+    "fills": true,
+    "from": "https://z-cdn.chatglm.cn/z-ai/static/logo.svg"
+  }
+}
