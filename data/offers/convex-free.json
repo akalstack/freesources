@@ -1,0 +1,93 @@
+{
+  "id": "convex-free",
+  "name": "Convex Free",
+  "provider": "Convex",
+  "summary": "A reactive backend: database, functions, files and search in TypeScript.",
+  "categories": [
+    "database",
+    "compute"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Included usage is shared by all projects on a team."
+  ],
+  "keywords": [
+    "backend",
+    "realtime",
+    "typescript"
+  ],
+  "signupUrl": "https://dashboard.convex.dev/",
+  "limits": [
+    {
+      "metric": "Function calls",
+      "amount": 1000000,
+      "unit": "calls",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Function calls (per million) 1M included"
+    },
+    {
+      "metric": "Database storage",
+      "amount": 0.5,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Database storage (per GB) 0.5 GB included"
+    },
+    {
+      "metric": "File storage",
+      "amount": 1,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "File storage (per GB) 1 GB included"
+    },
+    {
+      "metric": "Action compute",
+      "amount": 20,
+      "unit": "GB-hours",
+      "period": "month",
+      "source": "pricing",
+      "quote": "20 GB-hours included"
+    },
+    {
+      "metric": "Data egress",
+      "amount": 1,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Data egress (per GB) 1 GB included"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "pricing",
+    "quote": "Free has hard resource caps"
+  },
+  "agent": {
+    "env": [
+      "CONVEX_DEPLOY_KEY"
+    ],
+    "docs": "https://docs.convex.dev/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Convex pricing",
+      "url": "https://www.convex.dev/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

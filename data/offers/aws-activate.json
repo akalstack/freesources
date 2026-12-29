@@ -1,0 +1,68 @@
+{
+  "id": "aws-activate",
+  "name": "AWS Activate",
+  "provider": "Amazon Web Services",
+  "summary": "AWS credits for startups, from $1,000 up to $200,000.",
+  "categories": [
+    "cloud"
+  ],
+  "kind": "program",
+  "caveats": [
+    {
+      "text": "For startups before Series B, founded in the last 10 years, on the AWS paid plan.",
+      "source": "activate",
+      "quote": "Pre-series B, founded in the last 10 years, AWS Account on Paid Tier Plan"
+    }
+  ],
+  "keywords": [
+    "startup",
+    "credit"
+  ],
+  "signupUrl": "https://aws.amazon.com/startups/credits",
+  "limits": [
+    {
+      "metric": "Credits, starting amount",
+      "amount": 1000,
+      "unit": "USD",
+      "period": "once",
+      "source": "activate",
+      "quote": "Start with $1,000 USD in Activate Credits"
+    },
+    {
+      "metric": "Credits, maximum",
+      "note": "Through a partner such as an investor or accelerator",
+      "amount": 200000,
+      "unit": "USD",
+      "period": "once",
+      "source": "activate",
+      "quote": "Up to $200,000 USD in Activate Credits"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://aws.amazon.com/startups/credits"
+  },
+  "sources": {
+    "activate": {
+      "title": "AWS Activate credits",
+      "url": "https://aws.amazon.com/startups/credits"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

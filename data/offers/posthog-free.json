@@ -1,0 +1,114 @@
+{
+  "id": "posthog-free",
+  "name": "PostHog free tier",
+  "provider": "PostHog",
+  "summary": "Product analytics, session replay, feature flags, error tracking and AI observability.",
+  "categories": [
+    "monitoring"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "Without a card you get 1 project and 1 year of data.",
+      "source": "pricing",
+      "quote": "1 project. 1 year data retention"
+    },
+    "All projects in an organisation share the allowance."
+  ],
+  "keywords": [
+    "analytics",
+    "feature flags",
+    "heatmap",
+    "llm observability"
+  ],
+  "signupUrl": "https://us.posthog.com/signup",
+  "limits": [
+    {
+      "metric": "Analytics events",
+      "amount": 1000000,
+      "unit": "events",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Product analytics 1,000,000 events"
+    },
+    {
+      "metric": "Session replays",
+      "amount": 5000,
+      "unit": "recordings",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Session replay 5,000 recordings"
+    },
+    {
+      "metric": "Feature flag requests",
+      "amount": 1000000,
+      "unit": "requests",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Feature flags & Experiments 1,000,000 requests"
+    },
+    {
+      "metric": "Exceptions",
+      "amount": 100000,
+      "unit": "exceptions",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Error tracking 100,000 exceptions"
+    },
+    {
+      "metric": "AI observability events",
+      "amount": 100000,
+      "unit": "events",
+      "period": "month",
+      "source": "pricing",
+      "quote": "AI Observability 100,000 events"
+    },
+    {
+      "metric": "Survey responses",
+      "amount": 1500,
+      "unit": "responses",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Surveys 1,500 survey responses"
+    },
+    {
+      "metric": "Logs",
+      "amount": 10,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Logs 10 GB"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "No credit card required. Generous monthly usage limits on every product"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "POSTHOG_API_KEY"
+    ],
+    "docs": "https://posthog.com/docs"
+  },
+  "sources": {
+    "pricing": {
+      "title": "PostHog pricing",
+      "url": "https://posthog.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

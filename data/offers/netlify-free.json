@@ -1,0 +1,104 @@
+{
+  "id": "netlify-free",
+  "name": "Netlify Free",
+  "provider": "Netlify",
+  "summary": "Host sites and functions, with forms, a database, file storage and AI models, all paid from 300 credits a month.",
+  "categories": [
+    "hosting",
+    "compute"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "Accounts made before 4 September 2025 may still be on an older plan with different limits.",
+      "source": "credits",
+      "quote": "Starting on September 4, 2025, all new Netlify accounts will use the new credit-based pricing plans"
+    },
+    "The deploy and bandwidth figures are our own division of 300 credits by Netlify's rate."
+  ],
+  "keywords": [
+    "static site",
+    "jamstack",
+    "forms",
+    "frontend"
+  ],
+  "signupUrl": "https://app.netlify.com/signup",
+  "limits": [
+    {
+      "metric": "Credits, shared by everything",
+      "scope": "team",
+      "amount": 300,
+      "unit": "credits",
+      "period": "month",
+      "source": "credits",
+      "quote": "300 credits/month"
+    },
+    {
+      "metric": "Production deploys (15 credits each)",
+      "note": "If you spend every credit on deploys",
+      "amount": 20,
+      "unit": "deploys",
+      "period": "month",
+      "source": "credits",
+      "quote": "15 credits each"
+    },
+    {
+      "metric": "Bandwidth (20 credits per GB)",
+      "note": "If you spend every credit on bandwidth",
+      "amount": 15,
+      "unit": "GB",
+      "period": "month",
+      "source": "credits",
+      "quote": "20 credits per GB"
+    },
+    {
+      "metric": "Deploy previews",
+      "amount": "unlimited",
+      "unit": "deploys",
+      "period": "month",
+      "source": "credits",
+      "quote": "Deploy Previews or branch deploys 0 credits"
+    },
+    {
+      "metric": "Form submissions",
+      "amount": "unlimited",
+      "unit": "submissions",
+      "period": "month",
+      "source": "credits",
+      "quote": "Netlify Forms submissions Free for all credit plans"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "A hard limit. You cannot buy more on the Free plan.",
+    "source": "credits",
+    "quote": "Hard limit Option to purchase more credits"
+  },
+  "agent": {
+    "env": [
+      "NETLIFY_AUTH_TOKEN"
+    ],
+    "docs": "https://docs.netlify.com/",
+    "example": "npx netlify deploy --prod"
+  },
+  "sources": {
+    "credits": {
+      "title": "How Netlify credits work",
+      "url": "https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/how-credits-work/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

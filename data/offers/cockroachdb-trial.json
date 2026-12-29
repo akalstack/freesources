@@ -1,0 +1,62 @@
+{
+  "id": "cockroachdb-trial",
+  "name": "CockroachDB Cloud trial",
+  "provider": "Cockroach Labs",
+  "summary": "$400 to try distributed SQL for 30 days.",
+  "categories": [
+    "database"
+  ],
+  "kind": "trial-credit",
+  "expires": "30 days",
+  "keywords": [
+    "postgres",
+    "sql",
+    "distributed"
+  ],
+  "signupUrl": "https://cockroachlabs.cloud/signup",
+  "limits": [
+    {
+      "metric": "Credit",
+      "scope": "organization",
+      "amount": 400,
+      "unit": "USD",
+      "period": "once",
+      "source": "pricing",
+      "quote": "a 30-day free trial with $400 in credit"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "No credit card is required to try Standard"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "They are deleted after the grace period if you add no payment method.",
+    "source": "pricing",
+    "quote": "Your clusters are then paused, and you have a 30-day grace period"
+  },
+  "agent": {
+    "env": [
+      "DATABASE_URL"
+    ],
+    "docs": "https://www.cockroachlabs.com/docs/cockroachcloud/quickstart"
+  },
+  "sources": {
+    "pricing": {
+      "title": "CockroachDB pricing",
+      "url": "https://www.cockroachlabs.com/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

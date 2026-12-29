@@ -1,0 +1,61 @@
+{
+  "id": "brevo-free",
+  "name": "Brevo Free",
+  "provider": "Brevo",
+  "summary": "Email API, SMTP and newsletters.",
+  "categories": [
+    "email"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Brevo has to approve your account before you can send."
+  ],
+  "keywords": [
+    "smtp",
+    "newsletter",
+    "marketing email",
+    "transactional email"
+  ],
+  "signupUrl": "https://onboarding.brevo.com/account/register",
+  "limits": [
+    {
+      "metric": "Emails",
+      "amount": 300,
+      "unit": "emails",
+      "period": "day",
+      "source": "pricing",
+      "quote": "you can start sending up to 300 emails per day"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "Free forever, no credit card needed"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "BREVO_API_KEY"
+    ],
+    "docs": "https://developers.brevo.com/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Brevo pricing",
+      "url": "https://www.brevo.com/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

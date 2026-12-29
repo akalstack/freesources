@@ -1,0 +1,66 @@
+{
+  "id": "github-copilot-student",
+  "name": "GitHub Copilot for students",
+  "provider": "GitHub",
+  "summary": "Copilot at no cost for verified students, with unlimited code completions.",
+  "categories": [
+    "ai-coding"
+  ],
+  "kind": "program",
+  "caveats": [
+    "You need to verify as a student with GitHub Education.",
+    "The Student Developer Pack adds partner offers, each with its own terms."
+  ],
+  "keywords": [
+    "student",
+    "education",
+    "github student developer pack"
+  ],
+  "signupUrl": "https://github.com/education/students",
+  "limits": [
+    {
+      "metric": "Code completions",
+      "scope": "person",
+      "amount": "unlimited",
+      "unit": "completions",
+      "period": "month",
+      "source": "billing",
+      "quote": "Copilot Student includes unlimited code completions"
+    },
+    {
+      "metric": "Chat and agent use (AI credits)",
+      "scope": "person",
+      "unpublished": true,
+      "seeUrl": "https://github.com/settings/copilot",
+      "source": "billing",
+      "quote": "Copilot Free and Copilot Student both have an allowance of AI credits"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students"
+  },
+  "sources": {
+    "billing": {
+      "title": "Copilot billing for individuals",
+      "url": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

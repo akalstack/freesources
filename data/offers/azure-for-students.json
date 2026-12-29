@@ -1,0 +1,57 @@
+{
+  "id": "azure-for-students",
+  "name": "Azure for Students",
+  "provider": "Microsoft",
+  "summary": "$100 of Azure credit and free services for students, with no card.",
+  "categories": [
+    "cloud"
+  ],
+  "kind": "program",
+  "expires": "Renew each year while you are a student",
+  "keywords": [
+    "student",
+    "education",
+    "microsoft"
+  ],
+  "signupUrl": "https://azure.microsoft.com/en-us/free/students",
+  "limits": [
+    {
+      "metric": "Credit",
+      "scope": "student",
+      "amount": 100,
+      "unit": "USD",
+      "period": "year",
+      "source": "students",
+      "quote": "Access to full catalog of services up to free amounts and $100 credit"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "students",
+    "quote": "No credit card required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://learn.microsoft.com/azure/education-hub/"
+  },
+  "sources": {
+    "students": {
+      "title": "Azure for Students",
+      "url": "https://azure.microsoft.com/en-us/free/students"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

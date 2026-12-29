@@ -1,0 +1,9 @@
+{
+  "name": "freesources",
+  "displayName": "Freesources",
+  "tagline": "Free tiers and free credits, with the real limits.",
+  "repo": "akalstack/freesources",
+  "npm": "@akalstack/freesources",
+  "siteUrl": "https://freesources.akalstack.com",
+  "staleAfterDays": 45
+}

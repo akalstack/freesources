@@ -1,0 +1,175 @@
+{
+  "id": "gemini-api-text",
+  "name": "Gemini API: text models",
+  "provider": "Google",
+  "summary": "Free input and output tokens on Flash-class Gemini models and Gemma 4. The Pro-class and image models are paid only.",
+  "categories": [
+    "ai-text"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Image models (Nano Banana), video (Omni, Genie) and music (Lyria) are listed as not available on the free tier.",
+    {
+      "text": "Some models are paid only, such as Gemini Carbon.",
+      "source": "pricing",
+      "quote": "Gemini Carbon is not available on the Free tier"
+    },
+    "Google shows most limits per project in AI Studio after sign-in, not on a public page."
+  ],
+  "keywords": [
+    "llm",
+    "chat",
+    "gemini",
+    "ai studio",
+    "gemma",
+    "flash"
+  ],
+  "signupUrl": "https://aistudio.google.com/api-keys",
+  "limits": [
+    {
+      "metric": "Input and output tokens price",
+      "applies": "gemini-helium",
+      "amount": 0,
+      "unit": "USD",
+      "period": "total",
+      "source": "pricing",
+      "quote": "gemini-helium Try it in Google AI Studio … Input price | Free of charge"
+    },
+    {
+      "metric": "Input and output tokens price",
+      "applies": "gemini-4-hydrogen",
+      "amount": 0,
+      "unit": "USD",
+      "period": "total",
+      "source": "pricing",
+      "quote": "gemini-4-hydrogen Try it in Google AI Studio … Input price | Free of charge"
+    },
+    {
+      "metric": "Input and output tokens price",
+      "applies": "gemini-3.8-flash",
+      "amount": 0,
+      "unit": "USD",
+      "period": "total",
+      "source": "pricing",
+      "quote": "gemini-3.8-flash Try it in Google AI Studio … Input price | Free of charge"
+    },
+    {
+      "metric": "Input and output tokens price",
+      "applies": "gemini-3.5-flash-lite",
+      "amount": 0,
+      "unit": "USD",
+      "period": "total",
+      "source": "pricing",
+      "quote": "gemini-3.5-flash-lite Try it in Google AI Studio … Input price | Free of charge"
+    },
+    {
+      "metric": "Requests and tokens per minute, requests per day",
+      "scope": "project",
+      "applies": "Gemini Helium, Hydrogen, Flash, Flash-Lite, Gemma 4",
+      "unpublished": true,
+      "seeUrl": "https://aistudio.google.com/rate-limit",
+      "source": "limits",
+      "quote": "Rate limits depend on a variety of factors (such as your usage tier) and can be viewed in Google AI Studio"
+    },
+    {
+      "metric": "Requests",
+      "applies": "gemini-decision-2",
+      "scope": "project",
+      "amount": 200,
+      "unit": "requests",
+      "period": "minute",
+      "source": "limits",
+      "quote": "Free 200 50,000 10,000 Tier 1 4,500"
+    },
+    {
+      "metric": "Input tokens",
+      "applies": "gemini-decision-2",
+      "scope": "project",
+      "amount": 50000,
+      "unit": "tokens",
+      "period": "minute",
+      "source": "limits",
+      "quote": "Free 200 50,000 10,000 Tier 1 4,500"
+    },
+    {
+      "metric": "Requests",
+      "applies": "gemini-decision-2",
+      "scope": "project",
+      "resets": "Midnight Pacific time",
+      "amount": 10000,
+      "unit": "requests",
+      "period": "day",
+      "source": "limits",
+      "quote": "Free 200 50,000 10,000 Tier 1 4,500"
+    },
+    {
+      "metric": "Google Search grounding",
+      "applies": "gemini-2.5-flash-lite",
+      "scope": "project",
+      "resets": "Midnight Pacific time",
+      "amount": 500,
+      "unit": "requests",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Free of charge, up to 500 RPD (limit shared with Flash RPD)"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "note": "A billing account is only needed for the paid tier.",
+    "source": "billing",
+    "quote": "Upgrading from the Free Tier to the Paid Tier means linking a billing account"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": {
+    "text": "Only in the countries Google lists. An app offered to users in the EEA, Switzerland or the UK must use the paid tier.",
+    "source": "terms",
+    "quote": "You may use only Paid Services when making API Clients available to users in the European Economic Area, Switzerland, or the United Kingdom."
+  },
+  "commercialUse": {
+    "value": "restricted",
+    "note": "Meant for developers. Apps for people in the EEA, Switzerland or the UK must use the paid tier.",
+    "source": "terms",
+    "quote": "You may use only Paid Services when making API Clients available to users in the European Economic Area, Switzerland, or the United Kingdom."
+  },
+  "trainsOnData": {
+    "value": "yes",
+    "note": "On the free tier. Human reviewers may read it, so send nothing private.",
+    "source": "terms",
+    "quote": "Google uses the content you submit to the Services and any generated responses to provide, improve, and develop Google products"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "Returns HTTP 429. Nothing is billed without a billing account.",
+    "source": "limits",
+    "quote": "exceeding any of them will trigger a rate limit error"
+  },
+  "agent": {
+    "env": [
+      "GEMINI_API_KEY"
+    ],
+    "docs": "https://ai.google.dev/gemini-api/docs/quickstart",
+    "example": "curl \"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent\" \\\n  -H \"x-goog-api-key: $GEMINI_API_KEY\" -H \"Content-Type: application/json\" \\\n  -d '{\"contents\":[{\"parts\":[{\"text\":\"Hello\"}]}]}'"
+  },
+  "sources": {
+    "limits": {
+      "title": "Gemini API rate limits",
+      "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+    },
+    "pricing": {
+      "title": "Gemini API pricing",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    "terms": {
+      "title": "Gemini API terms",
+      "url": "https://ai.google.dev/gemini-api/terms"
+    },
+    "billing": {
+      "title": "Gemini API billing",
+      "url": "https://ai.google.dev/gemini-api/docs/billing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

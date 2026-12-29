@@ -1,0 +1,66 @@
+{
+  "id": "cloudflare-email-routing",
+  "name": "Cloudflare Email Routing",
+  "provider": "Cloudflare",
+  "summary": "Receive mail on your own domain and forward it or process it in a Worker.",
+  "categories": [
+    "email"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "On the free plan you can only send to addresses you verified. Sending to anyone else needs Workers Paid."
+  ],
+  "keywords": [
+    "mail",
+    "forward",
+    "custom domain"
+  ],
+  "signupUrl": "https://dash.cloudflare.com/sign-up",
+  "limits": [
+    {
+      "metric": "Inbound emails",
+      "amount": "unlimited",
+      "unit": "emails",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Free, to verified destination addresses only Unlimited"
+    },
+    {
+      "metric": "Emails to your own verified addresses",
+      "amount": "unlimited",
+      "unit": "emails",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Sends to verified destination addresses are free on every plan"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "CLOUDFLARE_API_TOKEN"
+    ],
+    "docs": "https://developers.cloudflare.com/email-service/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Email Service pricing",
+      "url": "https://developers.cloudflare.com/email-service/platform/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

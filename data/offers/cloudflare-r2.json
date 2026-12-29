@@ -1,0 +1,95 @@
+{
+  "id": "cloudflare-r2",
+  "name": "Cloudflare R2",
+  "provider": "Cloudflare",
+  "summary": "S3-compatible file storage with no egress fees.",
+  "categories": [
+    "storage"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "The free amount covers Standard storage only, not Infrequent Access."
+  ],
+  "keywords": [
+    "s3",
+    "object storage",
+    "bucket",
+    "files"
+  ],
+  "signupUrl": "https://dash.cloudflare.com/sign-up",
+  "limits": [
+    {
+      "metric": "Storage",
+      "amount": 10,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Storage 10 GB-month / month",
+      "note": "Averaged over the month."
+    },
+    {
+      "metric": "Class A operations (writes, lists)",
+      "amount": 1000000,
+      "unit": "requests",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Class A Operations 1 million requests / month"
+    },
+    {
+      "metric": "Class B operations (reads)",
+      "amount": 10000000,
+      "unit": "requests",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Class B Operations 10 million requests / month"
+    },
+    {
+      "metric": "Egress",
+      "amount": "unlimited",
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "egress remains free"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "note": "R2 must be added through a checkout that asks for a card or other payment method, even to use only the free amount.",
+    "source": "start",
+    "quote": "Complete the checkout flow to add an R2 subscription to your account"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "bills",
+    "note": "Usage past the free amount is charged to your payment method.",
+    "source": "pricing",
+    "quote": "You can use the following amount of storage and operations each month for free"
+  },
+  "agent": {
+    "env": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY"
+    ],
+    "docs": "https://developers.cloudflare.com/r2/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "R2 pricing",
+      "url": "https://developers.cloudflare.com/r2/pricing/"
+    },
+    "start": {
+      "title": "R2 get started",
+      "url": "https://developers.cloudflare.com/r2/get-started/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

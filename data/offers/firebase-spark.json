@@ -1,0 +1,122 @@
+{
+  "id": "firebase-spark",
+  "name": "Firebase Spark plan",
+  "provider": "Google",
+  "summary": "A no-cost backend for apps: sign-in, Firestore, analytics, push messages and crash reports.",
+  "categories": [
+    "database",
+    "auth",
+    "hosting"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Cloud Functions and Cloud Storage need the pay-as-you-go Blaze plan, which has its own free amounts."
+  ],
+  "keywords": [
+    "mobile",
+    "push notifications",
+    "firestore",
+    "backend"
+  ],
+  "signupUrl": "https://console.firebase.google.com/",
+  "limits": [
+    {
+      "metric": "Monthly active users",
+      "applies": "Authentication",
+      "scope": "project",
+      "amount": 50000,
+      "unit": "users",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Monthly active users 50K MAUs No-cost up to 50K MAUs"
+    },
+    {
+      "metric": "Stored data",
+      "applies": "Firestore",
+      "scope": "project",
+      "amount": 1,
+      "unit": "GiB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Stored data 1 GiB total No-cost up to 1 GiB total"
+    },
+    {
+      "metric": "Document reads",
+      "applies": "Firestore",
+      "scope": "project",
+      "amount": 50000,
+      "unit": "reads",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Document reads 50K reads/day"
+    },
+    {
+      "metric": "Document writes",
+      "applies": "Firestore",
+      "scope": "project",
+      "amount": 20000,
+      "unit": "writes",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Document writes 20K writes/day"
+    },
+    {
+      "metric": "Document deletes",
+      "applies": "Firestore",
+      "scope": "project",
+      "amount": 20000,
+      "unit": "deletes",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Document deletes 20K deletes/day"
+    },
+    {
+      "metric": "Network egress",
+      "applies": "Firestore",
+      "scope": "project",
+      "amount": 10,
+      "unit": "GiB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Network egress 10 GiB/month"
+    },
+    {
+      "metric": "Push messages",
+      "applies": "Cloud Messaging",
+      "amount": "unlimited",
+      "unit": "messages",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Cloud Messaging (FCM) No-cost"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "No payment method needed"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://firebase.google.com/docs"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Firebase pricing",
+      "url": "https://firebase.google.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

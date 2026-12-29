@@ -1,0 +1,83 @@
+{
+  "id": "mongodb-atlas-free",
+  "name": "MongoDB Atlas Free (M0)",
+  "provider": "MongoDB",
+  "summary": "A shared MongoDB cluster that stays free.",
+  "categories": [
+    "database"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "Atlas pauses a free cluster after 30 days without connections.",
+      "source": "limits",
+      "quote": "Atlas automatically pauses Free clusters after 30 days of inactivity"
+    },
+    "No backups on the free tier."
+  ],
+  "keywords": [
+    "nosql",
+    "document database"
+  ],
+  "signupUrl": "https://www.mongodb.com/cloud/atlas/register",
+  "limits": [
+    {
+      "metric": "Storage",
+      "amount": 512,
+      "unit": "MB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Atlas's free tier includes 512 MB of storage, 32MB of sort memory, and up to 100 operations per second"
+    },
+    {
+      "metric": "Operations",
+      "amount": 100,
+      "unit": "operations",
+      "period": "second",
+      "source": "pricing",
+      "quote": "Atlas's free tier includes 512 MB of storage, 32MB of sort memory, and up to 100 operations per second"
+    },
+    {
+      "metric": "Clusters",
+      "scope": "project",
+      "amount": 1,
+      "unit": "cluster",
+      "period": "total",
+      "source": "limits",
+      "quote": "You can deploy only one Free cluster per project"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "MONGODB_URI"
+    ],
+    "docs": "https://www.mongodb.com/docs/atlas/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "MongoDB pricing",
+      "url": "https://www.mongodb.com/pricing"
+    },
+    "limits": {
+      "title": "Atlas Free cluster limits",
+      "url": "https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

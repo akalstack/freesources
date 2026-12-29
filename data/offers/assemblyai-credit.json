@@ -1,0 +1,71 @@
+{
+  "id": "assemblyai-credit",
+  "name": "AssemblyAI $50 credit",
+  "provider": "AssemblyAI",
+  "summary": "$50 for transcription, streaming, speech understanding and text to speech.",
+  "categories": [
+    "speech-to-text",
+    "text-to-speech"
+  ],
+  "kind": "trial-credit",
+  "caveats": [
+    "The LLM Gateway is not covered."
+  ],
+  "keywords": [
+    "stt",
+    "transcription",
+    "diarization",
+    "tts"
+  ],
+  "signupUrl": "https://www.assemblyai.com/dashboard/signup",
+  "limits": [
+    {
+      "metric": "Credit",
+      "scope": "account",
+      "amount": 50,
+      "unit": "USD",
+      "period": "once",
+      "source": "pricing",
+      "quote": "$50 in free credits on signup, no credit card required"
+    },
+    {
+      "metric": "New streams",
+      "amount": 5,
+      "unit": "streams",
+      "period": "minute",
+      "source": "pricing",
+      "quote": "Free-tier streaming concurrency: 5 new streams per minute"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "$50 in free credits on signup, no credit card required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "ASSEMBLYAI_API_KEY"
+    ],
+    "docs": "https://www.assemblyai.com/docs"
+  },
+  "sources": {
+    "pricing": {
+      "title": "AssemblyAI pricing",
+      "url": "https://www.assemblyai.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

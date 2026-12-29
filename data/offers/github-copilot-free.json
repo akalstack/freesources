@@ -1,0 +1,73 @@
+{
+  "id": "github-copilot-free",
+  "name": "GitHub Copilot Free",
+  "provider": "GitHub",
+  "summary": "AI code completion, chat and agent mode in your editor.",
+  "categories": [
+    "ai-coding"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "You cannot pick a model. Copilot chooses one for you.",
+    "Only for people who do not get Copilot from an organisation."
+  ],
+  "keywords": [
+    "code completion",
+    "coding assistant",
+    "vscode"
+  ],
+  "signupUrl": "https://github.com/copilot",
+  "limits": [
+    {
+      "metric": "Code completions",
+      "scope": "person",
+      "amount": 2000,
+      "unit": "completions",
+      "period": "month",
+      "source": "plans",
+      "quote": "Limited to 2000 completions per month on Copilot Free"
+    },
+    {
+      "metric": "Chat and agent use (AI credits)",
+      "scope": "person",
+      "note": "The size of the allowance is not stated",
+      "unpublished": true,
+      "seeUrl": "https://github.com/settings/copilot",
+      "source": "plans",
+      "quote": "Copilot Free and Copilot Student both have an allowance of AI credits"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "features",
+    "quote": "No credit card required. Verified students have access"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://docs.github.com/en/copilot/get-started/plans"
+  },
+  "sources": {
+    "plans": {
+      "title": "GitHub Copilot plans",
+      "url": "https://docs.github.com/en/copilot/get-started/plans"
+    },
+    "features": {
+      "title": "GitHub Copilot features",
+      "url": "https://github.com/features/copilot/plans"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "cloudflare-durable-objects",
+  "name": "Cloudflare Durable Objects",
+  "provider": "Cloudflare",
+  "summary": "Stateful objects for chat rooms, games and live collaboration, with SQLite storage.",
+  "categories": [
+    "compute",
+    "database"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "websocket",
+    "realtime",
+    "stateful",
+    "agents"
+  ],
+  "signupUrl": "https://dash.cloudflare.com/sign-up",
+  "limits": [
+    {
+      "metric": "Requests",
+      "resets": "00:00 UTC",
+      "amount": 100000,
+      "unit": "requests",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Requests 100,000 / day"
+    },
+    {
+      "metric": "Duration",
+      "resets": "00:00 UTC",
+      "amount": 13000,
+      "unit": "GB-seconds",
+      "period": "day",
+      "source": "pricing",
+      "quote": "13,000 GB-s / day"
+    },
+    {
+      "metric": "Rows read",
+      "resets": "00:00 UTC",
+      "amount": 5000000,
+      "unit": "rows",
+      "period": "day",
+      "source": "pricing",
+      "quote": "5 million / day First 25 billion"
+    },
+    {
+      "metric": "Rows written",
+      "resets": "00:00 UTC",
+      "amount": 100000,
+      "unit": "rows",
+      "period": "day",
+      "source": "pricing",
+      "quote": "100,000 / day First 50 million"
+    },
+    {
+      "metric": "Stored data",
+      "amount": 5,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Stored … 5 GB (total)"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "pricing",
+    "quote": "If you exceed any one of the free tier limits, further operations on your Durable Objects may fail with an error"
+  },
+  "agent": {
+    "env": [
+      "CLOUDFLARE_API_TOKEN"
+    ],
+    "docs": "https://developers.cloudflare.com/durable-objects/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Durable Objects pricing",
+      "url": "https://developers.cloudflare.com/durable-objects/platform/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

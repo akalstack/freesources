@@ -1,0 +1,92 @@
+{
+  "id": "grafana-cloud-free",
+  "name": "Grafana Cloud Free",
+  "provider": "Grafana Labs",
+  "summary": "Hosted metrics, logs, traces and dashboards.",
+  "categories": [
+    "monitoring"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "prometheus",
+    "loki",
+    "metrics",
+    "logs",
+    "dashboards",
+    "opentelemetry"
+  ],
+  "signupUrl": "https://grafana.com/auth/sign-up/create-user",
+  "limits": [
+    {
+      "metric": "Metrics",
+      "amount": 10000,
+      "unit": "active series",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Limited to 10k active series per month"
+    },
+    {
+      "metric": "Logs",
+      "amount": 50,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Limited to 50 GB ingested per month"
+    },
+    {
+      "metric": "Dashboard users",
+      "amount": 3,
+      "unit": "users",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Limited to 3 active users per month"
+    },
+    {
+      "metric": "Synthetic API tests",
+      "amount": 100000,
+      "unit": "runs",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Limited to 100k API test executions"
+    },
+    {
+      "metric": "Retention",
+      "amount": 14,
+      "unit": "days",
+      "period": "total",
+      "source": "pricing",
+      "quote": "14 days retention for metrics, logs, traces, profiles"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "No credit card required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "GRAFANA_CLOUD_API_KEY"
+    ],
+    "docs": "https://grafana.com/docs/grafana-cloud/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Grafana Cloud pricing",
+      "url": "https://grafana.com/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

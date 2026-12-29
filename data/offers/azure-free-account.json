@@ -1,0 +1,84 @@
+{
+  "id": "azure-free-account",
+  "name": "Azure free account: $200 credit",
+  "provider": "Microsoft",
+  "summary": "$200 for 30 days, then 12 months of popular services in free amounts.",
+  "categories": [
+    "cloud",
+    "compute",
+    "database"
+  ],
+  "kind": "trial-credit",
+  "expires": "The credit lasts 30 days, the free services 12 months",
+  "caveats": [
+    "New Azure customers only."
+  ],
+  "keywords": [
+    "microsoft",
+    "vm",
+    "credit"
+  ],
+  "signupUrl": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+  "limits": [
+    {
+      "metric": "Credit",
+      "scope": "new customer",
+      "amount": 200,
+      "unit": "USD",
+      "period": "once",
+      "source": "azure",
+      "quote": "$200 credit to use on Azure services within 30 days"
+    },
+    {
+      "metric": "B1s, B2pts v2 and B2ats v2 virtual machines",
+      "applies": "12 months free",
+      "note": "750 hours of each type",
+      "amount": 750,
+      "unit": "hours",
+      "period": "month",
+      "source": "azure",
+      "quote": "750 hours each of B1s, B2pts v2 (Arm-based), and B2ats v2 (AMD-based) burstable VMs"
+    },
+    {
+      "metric": "PostgreSQL Flexible Server B1MS",
+      "applies": "12 months free",
+      "note": "With 32 GB storage",
+      "amount": 750,
+      "unit": "hours",
+      "period": "month",
+      "source": "azure",
+      "quote": "750 hours of Flexible Server"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "source": "azure",
+    "quote": "there may be a temporary $1 authorization placed on your card"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "azure",
+    "quote": "Move to pay-as-you-go pricing to continue beyond 30 days or after credit is used up"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://learn.microsoft.com/azure/"
+  },
+  "sources": {
+    "azure": {
+      "title": "Azure free account",
+      "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

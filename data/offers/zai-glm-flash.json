@@ -1,0 +1,83 @@
+{
+  "id": "zai-glm-flash",
+  "name": "Z.ai GLM Flash models",
+  "provider": "Z.ai",
+  "summary": "GLM-4.7-Flash, GLM-4.5-Flash and the vision model GLM-4.6V-Flash cost nothing on the API.",
+  "categories": [
+    "ai-text"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "llm",
+    "glm",
+    "zhipu",
+    "vision"
+  ],
+  "signupUrl": "https://z.ai/manage-apikey/apikey-list",
+  "limits": [
+    {
+      "metric": "Token price",
+      "applies": "GLM-4.7-Flash",
+      "amount": 0,
+      "unit": "USD",
+      "period": "total",
+      "source": "pricing",
+      "quote": "GLM-4.7-Flash | Free | Free | Free | Free"
+    },
+    {
+      "metric": "Token price",
+      "applies": "GLM-4.5-Flash",
+      "amount": 0,
+      "unit": "USD",
+      "period": "total",
+      "source": "pricing",
+      "quote": "GLM-4.5-Flash | Free | Free | Free | Free"
+    },
+    {
+      "metric": "Token price",
+      "applies": "GLM-4.6V-Flash",
+      "amount": 0,
+      "unit": "USD",
+      "period": "total",
+      "source": "pricing",
+      "quote": "GLM-4.6V-Flash | Free | Free | Free | Free"
+    },
+    {
+      "metric": "Requests",
+      "note": "Shown only after you sign in",
+      "unpublished": true,
+      "seeUrl": "https://z.ai/manage-apikey/rate-limits",
+      "source": "pricing",
+      "quote": "GLM-4.7-Flash | Free | Free | Free | Free"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "ZAI_API_KEY"
+    ],
+    "docs": "https://docs.z.ai/guides/overview/quick-start"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Z.ai pricing",
+      "url": "https://docs.z.ai/guides/overview/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

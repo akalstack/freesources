@@ -1,0 +1,81 @@
+{
+  "id": "aws-free-credits",
+  "name": "AWS Free Tier credits",
+  "provider": "Amazon Web Services",
+  "summary": "Up to $200 for new AWS customers: $100 at sign-up and up to $100 more for trying key services.",
+  "categories": [
+    "cloud"
+  ],
+  "kind": "trial-credit",
+  "expires": "6 months after you open the account",
+  "caveats": [
+    "Not for anyone who has, or ever had, an AWS account."
+  ],
+  "keywords": [
+    "ec2",
+    "bedrock",
+    "s3",
+    "credit"
+  ],
+  "signupUrl": "https://aws.amazon.com/free/",
+  "limits": [
+    {
+      "metric": "Credit at sign-up",
+      "scope": "new customer",
+      "amount": 100,
+      "unit": "USD",
+      "period": "once",
+      "source": "faq",
+      "quote": "up to $200 in AWS credits, $100 upon sign-up and up to $100 more"
+    },
+    {
+      "metric": "Extra credit for activities",
+      "scope": "new customer",
+      "amount": 100,
+      "unit": "USD",
+      "period": "once",
+      "source": "faq",
+      "quote": "up to $200 in AWS credits, $100 upon sign-up and up to $100 more"
+    }
+  ],
+  "card": {
+    "value": "sometimes",
+    "note": "AWS may ask for one to check who you are.",
+    "source": "faq",
+    "quote": "A payment method isn't required to sign up for most new customers"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "On the Free plan, after 6 months or when the credit is gone. You have 90 days to upgrade and get it back.",
+    "source": "plans",
+    "quote": "your account closes automatically, and you lose access to your resources and data"
+  },
+  "agent": {
+    "env": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY"
+    ],
+    "docs": "https://docs.aws.amazon.com/"
+  },
+  "sources": {
+    "faq": {
+      "title": "AWS Free Tier FAQ",
+      "url": "https://aws.amazon.com/free/free-tier-faqs/"
+    },
+    "plans": {
+      "title": "AWS free and paid plans",
+      "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans.html"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

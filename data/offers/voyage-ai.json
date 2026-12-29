@@ -1,0 +1,90 @@
+{
+  "id": "voyage-ai",
+  "name": "Voyage AI free tokens",
+  "provider": "MongoDB",
+  "summary": "The first 200 million embedding tokens are free for every account.",
+  "categories": [
+    "embeddings"
+  ],
+  "kind": "trial-credit",
+  "caveats": [
+    "The published rate limits start at the tier with a payment method. Limits without one are not given."
+  ],
+  "keywords": [
+    "rag",
+    "vectors",
+    "semantic search",
+    "code search"
+  ],
+  "signupUrl": "https://dashboard.voyageai.com/",
+  "limits": [
+    {
+      "metric": "Tokens",
+      "scope": "account",
+      "applies": "voyage-4 family, voyage-context-4, voyage-code-4",
+      "amount": 200000000,
+      "unit": "tokens",
+      "period": "once",
+      "source": "pricing",
+      "quote": "The first 200 million tokens for voyage-4-large"
+    },
+    {
+      "metric": "Tokens",
+      "scope": "account",
+      "applies": "voyage-finance-2, voyage-law-2",
+      "amount": 50000000,
+      "unit": "tokens",
+      "period": "once",
+      "source": "pricing",
+      "quote": "or the first 50 million tokens for voyage-finance-2"
+    },
+    {
+      "metric": "Pixels",
+      "scope": "account",
+      "applies": "voyage-multimodal-3.5, voyage-multimodal-3",
+      "amount": 150000000000,
+      "unit": "pixels",
+      "period": "once",
+      "source": "pricing",
+      "quote": "The first 200M text tokens and 150B pixels"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "opt-out",
+    "note": "Opting out needs a payment method on file.",
+    "source": "faq",
+    "quote": "To opt out, you must have a payment method on file"
+  },
+  "atLimit": {
+    "value": "bills",
+    "source": "pricing",
+    "quote": "Subsequent usage is priced per token"
+  },
+  "agent": {
+    "env": [
+      "VOYAGE_API_KEY"
+    ],
+    "docs": "https://docs.voyageai.com/docs/quickstart-tutorial"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Voyage AI pricing",
+      "url": "https://docs.voyageai.com/docs/pricing"
+    },
+    "faq": {
+      "title": "Voyage AI FAQ",
+      "url": "https://docs.voyageai.com/docs/faq"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

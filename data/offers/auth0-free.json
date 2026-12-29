@@ -1,0 +1,76 @@
+{
+  "id": "auth0-free",
+  "name": "Auth0 Free",
+  "provider": "Okta",
+  "summary": "Login for web, mobile and agents.",
+  "categories": [
+    "auth"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "login",
+    "oauth",
+    "sso",
+    "users"
+  ],
+  "signupUrl": "https://auth0.com/signup",
+  "limits": [
+    {
+      "metric": "Monthly active users",
+      "amount": 25000,
+      "unit": "users",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Up to 25,000 monthly active users"
+    },
+    {
+      "metric": "Organizations",
+      "amount": 5,
+      "unit": "organizations",
+      "period": "total",
+      "source": "pricing",
+      "quote": "5 Organizations"
+    },
+    {
+      "metric": "Enterprise connections",
+      "amount": 1,
+      "unit": "connection",
+      "period": "total",
+      "source": "pricing",
+      "quote": "1 Enterprise Connection"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "No credit card needed to sign up"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "AUTH0_DOMAIN",
+      "AUTH0_CLIENT_ID",
+      "AUTH0_CLIENT_SECRET"
+    ],
+    "docs": "https://auth0.com/docs"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Auth0 pricing",
+      "url": "https://auth0.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

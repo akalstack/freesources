@@ -1,0 +1,73 @@
+{
+  "id": "cloudflare-turnstile",
+  "name": "Cloudflare Turnstile",
+  "provider": "Cloudflare",
+  "summary": "A CAPTCHA alternative that works on any site.",
+  "categories": [
+    "auth"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "captcha",
+    "bot",
+    "spam"
+  ],
+  "signupUrl": "https://dash.cloudflare.com/sign-up",
+  "limits": [
+    {
+      "metric": "Challenges",
+      "amount": "unlimited",
+      "unit": "challenges",
+      "period": "total",
+      "source": "plans",
+      "quote": "Unlimited challenges (traffic or verification requests) Yes"
+    },
+    {
+      "metric": "Widgets",
+      "scope": "account",
+      "amount": 20,
+      "unit": "widgets",
+      "period": "total",
+      "source": "plans",
+      "quote": "Up to 20 widgets"
+    },
+    {
+      "metric": "Hostnames",
+      "scope": "widget",
+      "amount": 10,
+      "unit": "hostnames",
+      "period": "total",
+      "source": "plans",
+      "quote": "10 hostnames per widget"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "TURNSTILE_SECRET_KEY"
+    ],
+    "docs": "https://developers.cloudflare.com/turnstile/"
+  },
+  "sources": {
+    "plans": {
+      "title": "Turnstile plans",
+      "url": "https://developers.cloudflare.com/turnstile/plans/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

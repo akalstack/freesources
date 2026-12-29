@@ -1,0 +1,71 @@
+{
+  "id": "cloudflare-vectorize",
+  "name": "Cloudflare Vectorize",
+  "provider": "Cloudflare",
+  "summary": "A vector database for search and RAG on Workers.",
+  "categories": [
+    "vector-database"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "rag",
+    "embeddings",
+    "semantic search"
+  ],
+  "signupUrl": "https://dash.cloudflare.com/sign-up",
+  "limits": [
+    {
+      "metric": "Queried vector dimensions",
+      "amount": 30000000,
+      "unit": "dimensions",
+      "period": "month",
+      "source": "pricing",
+      "quote": "30 million queried vector dimensions / month"
+    },
+    {
+      "metric": "Stored vector dimensions",
+      "amount": 5000000,
+      "unit": "dimensions",
+      "period": "total",
+      "source": "pricing",
+      "quote": "5 million stored vector dimensions"
+    },
+    {
+      "metric": "Indexes",
+      "amount": 100,
+      "unit": "indexes",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Indexes 100 Unlimited"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "CLOUDFLARE_API_TOKEN"
+    ],
+    "docs": "https://developers.cloudflare.com/vectorize/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Vectorize pricing",
+      "url": "https://developers.cloudflare.com/vectorize/platform/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

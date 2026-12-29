@@ -1,0 +1,85 @@
+{
+  "id": "qdrant-cloud-free",
+  "name": "Qdrant Cloud free cluster",
+  "provider": "Qdrant",
+  "summary": "A small managed vector database cluster.",
+  "categories": [
+    "vector-database"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "Unused clusters are suspended after 1 week and deleted after 4 weeks.",
+      "source": "cluster",
+      "quote": "free tier clusters are automatically suspended after 1 week, and deleted after 4 weeks of inactivity"
+    }
+  ],
+  "keywords": [
+    "rag",
+    "embeddings",
+    "semantic search"
+  ],
+  "signupUrl": "https://cloud.qdrant.io/",
+  "limits": [
+    {
+      "metric": "Memory",
+      "amount": 1,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Single Node: 0.5 vCPU / 1 GB RAM / 4 GB disk"
+    },
+    {
+      "metric": "Disk",
+      "amount": 4,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Single Node: 0.5 vCPU / 1 GB RAM / 4 GB disk"
+    },
+    {
+      "metric": "CPU",
+      "amount": 0.5,
+      "unit": "vCPU",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Single Node: 0.5 vCPU / 1 GB RAM / 4 GB disk"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "source": "cluster",
+    "quote": "Add a credit card on the Billing Details screen to create a free cluster. You will not be charged"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "QDRANT_URL",
+      "QDRANT_API_KEY"
+    ],
+    "docs": "https://qdrant.tech/documentation/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Qdrant pricing",
+      "url": "https://qdrant.tech/pricing/"
+    },
+    "cluster": {
+      "title": "Create a Qdrant cluster",
+      "url": "https://qdrant.tech/documentation/cloud/create-cluster/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

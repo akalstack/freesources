@@ -1,0 +1,8 @@
+node_modules/
+site-dist/
+.wrangler/
+.env*
+*.log
+.DS_Store
+report.json
+report.md

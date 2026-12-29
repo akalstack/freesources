@@ -1,0 +1,64 @@
+{
+  "id": "deepgram-credit",
+  "name": "Deepgram $200 credit",
+  "provider": "Deepgram",
+  "summary": "$200 for speech to text, text to speech and voice agents. It does not expire.",
+  "categories": [
+    "speech-to-text",
+    "text-to-speech",
+    "realtime-voice"
+  ],
+  "kind": "trial-credit",
+  "expires": "Does not expire",
+  "keywords": [
+    "stt",
+    "tts",
+    "transcription",
+    "nova",
+    "voice agent"
+  ],
+  "signupUrl": "https://console.deepgram.com/signup",
+  "limits": [
+    {
+      "metric": "Credit",
+      "scope": "account",
+      "note": "About 43,000 minutes of Nova-3 transcription, by Deepgram's count",
+      "amount": 200,
+      "unit": "USD",
+      "period": "once",
+      "source": "pricing",
+      "quote": "Free $200 credit"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "No credit card is required to start"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "DEEPGRAM_API_KEY"
+    ],
+    "docs": "https://developers.deepgram.com/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Deepgram pricing",
+      "url": "https://deepgram.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

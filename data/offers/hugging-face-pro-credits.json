@@ -1,0 +1,75 @@
+{
+  "id": "hugging-face-pro-credits",
+  "name": "Hugging Face PRO compute credits",
+  "provider": "Hugging Face",
+  "summary": "PRO includes $2 a month to spend on inference, Spaces hardware and jobs.",
+  "categories": [
+    "ai-text",
+    "gpu"
+  ],
+  "kind": "included-with-plan",
+  "keywords": [
+    "inference"
+  ],
+  "signupUrl": "https://huggingface.co/subscribe/pro",
+  "limits": [
+    {
+      "metric": "Compute credits",
+      "scope": "account",
+      "amount": 2,
+      "unit": "USD",
+      "period": "month",
+      "source": "inference",
+      "quote": "PRO Users $2.00 All Hugging Face compute services"
+    },
+    {
+      "metric": "ZeroGPU time",
+      "scope": "account",
+      "amount": 40,
+      "unit": "minutes",
+      "period": "day",
+      "source": "zerogpu",
+      "quote": "PRO account 40 minutes"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "note": "PRO costs $9 a month.",
+    "source": "pricing",
+    "quote": "PRO Account Boost your personal HF experience $9 /month"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "HF_TOKEN"
+    ],
+    "docs": "https://huggingface.co/docs/inference-providers"
+  },
+  "sources": {
+    "inference": {
+      "title": "Inference Providers pricing",
+      "url": "https://huggingface.co/docs/inference-providers/pricing"
+    },
+    "zerogpu": {
+      "title": "ZeroGPU docs",
+      "url": "https://huggingface.co/docs/hub/spaces-zerogpu"
+    },
+    "pricing": {
+      "title": "Hugging Face pricing",
+      "url": "https://huggingface.co/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

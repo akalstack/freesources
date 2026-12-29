@@ -1,0 +1,77 @@
+{
+  "id": "fly-io-free",
+  "name": "Fly.io Free plan",
+  "provider": "Fly.io",
+  "summary": "Run containers near your users. $5 of usage a month once you add a card.",
+  "categories": [
+    "hosting",
+    "compute"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Personal organisation only."
+  ],
+  "keywords": [
+    "docker",
+    "vm",
+    "containers",
+    "backend"
+  ],
+  "signupUrl": "https://fly.io/app/sign-up",
+  "limits": [
+    {
+      "metric": "Usage, with a card added",
+      "resets": "First of the month",
+      "amount": 5,
+      "unit": "USD",
+      "period": "month",
+      "source": "plan",
+      "quote": "With a credit card: you get $5 of usage every month"
+    },
+    {
+      "metric": "Credit, without a card",
+      "note": "Expires after 7 days",
+      "amount": 1,
+      "unit": "USD",
+      "period": "once",
+      "source": "plan",
+      "quote": "you get $1 of credit when you create your account"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "note": "Without one you only get $1 for 7 days.",
+    "source": "plan",
+    "quote": "add a credit card to get $5 of usage every month"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "bills",
+    "note": "Going over $5 moves you to the paid plan and bills the whole month, including the first $5.",
+    "source": "plan",
+    "quote": "the whole month's usage is billed at standard rates from the first cent"
+  },
+  "agent": {
+    "env": [
+      "FLY_API_TOKEN"
+    ],
+    "docs": "https://fly.io/docs/",
+    "example": "fly deploy --ha=false"
+  },
+  "sources": {
+    "plan": {
+      "title": "Fly.io Free plan",
+      "url": "https://docs.fly.io/about/free-plan"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

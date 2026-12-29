@@ -1,0 +1,79 @@
+{
+  "id": "upstash-vector",
+  "name": "Upstash Vector Free",
+  "provider": "Upstash",
+  "summary": "Serverless vector database with a REST API.",
+  "categories": [
+    "vector-database"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "rag",
+    "embeddings",
+    "semantic search"
+  ],
+  "signupUrl": "https://console.upstash.com/",
+  "limits": [
+    {
+      "metric": "Queries",
+      "amount": 10000,
+      "unit": "queries",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Daily query limit: 10K"
+    },
+    {
+      "metric": "Vectors x dimensions",
+      "amount": 200000000,
+      "unit": "dimensions",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Max vectors × dimensions: 200M"
+    },
+    {
+      "metric": "Data and metadata",
+      "amount": 1,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Max total data/metadata size: 1 GB"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "note": "Adding a card moves all your free Upstash resources to paid plans.",
+    "source": "billing",
+    "quote": "Upstash does not require a credit card for Free databases"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "UPSTASH_VECTOR_REST_URL",
+      "UPSTASH_VECTOR_REST_TOKEN"
+    ],
+    "docs": "https://upstash.com/docs/vector"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Upstash Vector pricing",
+      "url": "https://upstash.com/pricing/vector"
+    },
+    "billing": {
+      "title": "Upstash payment methods",
+      "url": "https://upstash.com/docs/common/account/addapaymentmethod"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

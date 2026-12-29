@@ -1,0 +1,95 @@
+{
+  "id": "google-ai-plan-cloud-credits",
+  "name": "Google Cloud credits in Google AI plans",
+  "provider": "Google",
+  "summary": "Google AI Pro and Ultra include monthly credits for Google Cloud, the Gemini API and Firebase. Plans that unlock Antigravity come with them too.",
+  "categories": [
+    "cloud",
+    "ai-text"
+  ],
+  "kind": "included-with-plan",
+  "expires": "Each monthly credit expires one year after it is granted",
+  "caveats": [
+    "You have to claim the benefit in the Google Developer Program. It is not automatic.",
+    "It cannot be shared with your family group.",
+    "This is a separate thing from AI credits, which you buy to extend Antigravity and Gemini app usage."
+  ],
+  "keywords": [
+    "antigravity",
+    "google one",
+    "gcp",
+    "credit",
+    "gemini",
+    "ultra"
+  ],
+  "signupUrl": "https://developers.google.com/program/plans-and-pricing",
+  "limits": [
+    {
+      "metric": "Cloud credit",
+      "applies": "Google AI Pro",
+      "scope": "subscriber",
+      "resets": "Monthly, from the day you activated the benefit",
+      "amount": 10,
+      "unit": "USD",
+      "period": "month",
+      "source": "benefits",
+      "quote": "Google AI Pro: $10 USD per month in GenAI and Google Cloud developer credits"
+    },
+    {
+      "metric": "Cloud credit",
+      "applies": "Google AI Ultra 5x",
+      "scope": "subscriber",
+      "resets": "Monthly, from the day you activated the benefit",
+      "amount": 40,
+      "unit": "USD",
+      "period": "month",
+      "source": "benefits",
+      "quote": "Google AI Ultra 5x: $40 USD per month in GenAI and Google Cloud developer credits"
+    },
+    {
+      "metric": "Cloud credit",
+      "applies": "Google AI Ultra 20x",
+      "scope": "subscriber",
+      "resets": "Monthly, from the day you activated the benefit",
+      "amount": 100,
+      "unit": "USD",
+      "period": "month",
+      "source": "benefits",
+      "quote": "Google AI Ultra 20x: $100 USD per month in GenAI and Google Cloud developer credits"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "note": "You need the paid Google AI plan.",
+    "source": "pro",
+    "quote": "you must have an active Google AI Pro membership linked to your Google Developer profile"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://developers.google.com/profile/help/benefits?hl=en"
+  },
+  "sources": {
+    "benefits": {
+      "title": "Google Developer Program benefits",
+      "url": "https://developers.google.com/profile/help/benefits?hl=en"
+    },
+    "pro": {
+      "title": "Google AI Pro benefits",
+      "url": "https://support.google.com/googleone/answer/14534406?hl=en"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

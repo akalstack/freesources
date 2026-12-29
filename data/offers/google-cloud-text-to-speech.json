@@ -1,0 +1,83 @@
+{
+  "id": "google-cloud-text-to-speech",
+  "name": "Google Cloud Text-to-Speech",
+  "provider": "Google",
+  "summary": "Free characters every month for WaveNet, Chirp 3 HD and Standard voices.",
+  "categories": [
+    "text-to-speech"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "The Gemini TTS models have no free allowance here. They are free in the Gemini API instead."
+  ],
+  "keywords": [
+    "tts",
+    "voice",
+    "gcp",
+    "speech",
+    "audio"
+  ],
+  "signupUrl": "https://console.cloud.google.com/apis/library/texttospeech.googleapis.com",
+  "limits": [
+    {
+      "metric": "Characters",
+      "applies": "WaveNet voices",
+      "amount": 4000000,
+      "unit": "characters",
+      "period": "month",
+      "source": "pricing",
+      "quote": "WaveNet voices (sku:9D01-5995-B545) 0 to 4 million characters"
+    },
+    {
+      "metric": "Characters",
+      "applies": "Chirp 3 HD voices",
+      "amount": 1000000,
+      "unit": "characters",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Chirp 3: HD voices (sku:F977-2280-6F1B) 0 to 1 million characters"
+    },
+    {
+      "metric": "Characters",
+      "applies": "Studio voices",
+      "amount": 1000000,
+      "unit": "characters",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Studio voices (sku:84AB-48C0-F9C3) 0 to 1 million characters"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "source": "pricing",
+    "quote": "You must enable billing to use Text-to-Speech"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "bills",
+    "source": "pricing",
+    "quote": "will be automatically charged if your usage exceeds the number of free characters allowed per month"
+  },
+  "agent": {
+    "env": [
+      "GOOGLE_APPLICATION_CREDENTIALS"
+    ],
+    "docs": "https://cloud.google.com/text-to-speech/docs"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Text-to-Speech pricing",
+      "url": "https://cloud.google.com/text-to-speech/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

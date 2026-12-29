@@ -1,0 +1,128 @@
+{
+  "id": "neon-free",
+  "name": "Neon Free",
+  "provider": "Neon",
+  "summary": "Serverless Postgres with branching. It scales to zero when idle.",
+  "categories": [
+    "database",
+    "auth"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "Compute sleeps after 5 minutes without use.",
+      "source": "plans",
+      "quote": "After 5 min | After 5 min, can be disabled"
+    }
+  ],
+  "keywords": [
+    "postgres",
+    "sql",
+    "serverless",
+    "pgvector"
+  ],
+  "signupUrl": "https://console.neon.tech/signup",
+  "limits": [
+    {
+      "metric": "Compute",
+      "scope": "project",
+      "amount": 100,
+      "unit": "CU-hours",
+      "period": "month",
+      "source": "plans",
+      "quote": "100 CU-hours/project"
+    },
+    {
+      "metric": "Storage",
+      "scope": "project",
+      "note": "Up to 20 GB across the account",
+      "amount": 1,
+      "unit": "GB",
+      "period": "total",
+      "source": "plans",
+      "quote": "1 GB/project, 20 GB account total"
+    },
+    {
+      "metric": "Projects",
+      "amount": 100,
+      "unit": "projects",
+      "period": "total",
+      "source": "plans",
+      "quote": "Free: 100 projects"
+    },
+    {
+      "metric": "Branches",
+      "scope": "project",
+      "amount": 10,
+      "unit": "branches",
+      "period": "total",
+      "source": "plans",
+      "quote": "Free: 10 branches/project"
+    },
+    {
+      "metric": "Network transfer",
+      "scope": "project",
+      "amount": 5,
+      "unit": "GB",
+      "period": "month",
+      "source": "plans",
+      "quote": "5 GB per project included"
+    },
+    {
+      "metric": "Neon Auth users",
+      "scope": "project",
+      "amount": 60000,
+      "unit": "users",
+      "period": "month",
+      "source": "plans",
+      "quote": "Up to 60k MAU/project"
+    },
+    {
+      "metric": "Autoscaling size",
+      "amount": 2,
+      "unit": "CU",
+      "period": "total",
+      "source": "plans",
+      "quote": "Up to 2 CU (8 GB RAM)"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "The Free plan is permanent, not a trial, and doesn't require a credit card"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "Going over the storage limit blocks writes. Your data is kept.",
+    "source": "pricing",
+    "quote": "that project's compute is suspended until the next billing period"
+  },
+  "agent": {
+    "env": [
+      "DATABASE_URL",
+      "NEON_API_KEY"
+    ],
+    "docs": "https://neon.com/docs"
+  },
+  "sources": {
+    "plans": {
+      "title": "Neon plans",
+      "url": "https://neon.com/docs/introduction/plans"
+    },
+    "pricing": {
+      "title": "Neon pricing",
+      "url": "https://neon.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

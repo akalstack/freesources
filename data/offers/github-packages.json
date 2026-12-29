@@ -1,0 +1,81 @@
+{
+  "id": "github-packages",
+  "name": "GitHub Packages and Container registry",
+  "provider": "GitHub",
+  "summary": "Host npm, Maven, NuGet, RubyGems and container packages.",
+  "categories": [
+    "storage",
+    "ci"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Container images are free for now. GitHub promises at least one month of notice before that changes."
+  ],
+  "keywords": [
+    "docker",
+    "registry",
+    "npm",
+    "containers"
+  ],
+  "signupUrl": "https://github.com/signup",
+  "limits": [
+    {
+      "metric": "Public packages",
+      "amount": "unlimited",
+      "unit": "packages",
+      "period": "total",
+      "source": "billing",
+      "quote": "GitHub Packages usage is free for public packages"
+    },
+    {
+      "metric": "Private storage",
+      "scope": "account",
+      "note": "Shared with Actions artifacts",
+      "amount": 500,
+      "unit": "MB",
+      "period": "total",
+      "source": "billing",
+      "quote": "GitHub Free 500 MB 1 GB"
+    },
+    {
+      "metric": "Private data transfer",
+      "scope": "account",
+      "amount": 1,
+      "unit": "GB",
+      "period": "month",
+      "source": "billing",
+      "quote": "GitHub Free 500 MB 1 GB"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "billing",
+    "quote": "If your account does not have a valid payment method on file, usage is blocked once you use up your quota"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "GITHUB_TOKEN"
+    ],
+    "docs": "https://docs.github.com/en/packages"
+  },
+  "sources": {
+    "billing": {
+      "title": "GitHub Packages billing",
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-packages"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

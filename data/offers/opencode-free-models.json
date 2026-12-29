@@ -1,0 +1,70 @@
+{
+  "id": "opencode-free-models",
+  "name": "OpenCode free models",
+  "provider": "OpenCode",
+  "summary": "Free coding models inside the OpenCode agent, such as DeepSeek V4.1 Flash and MiMo.",
+  "categories": [
+    "ai-coding"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "The free chat models only work inside OpenCode, not from other apps.",
+    "Each model is free for a limited time."
+  ],
+  "keywords": [
+    "coding agent",
+    "deepseek",
+    "cli",
+    "terminal"
+  ],
+  "signupUrl": "https://opencode.ai/",
+  "limits": [
+    {
+      "metric": "Price of the free models",
+      "applies": "Models marked Free",
+      "amount": 0,
+      "unit": "USD",
+      "period": "total",
+      "source": "zen",
+      "quote": "DeepSeek V4.1 Flash 1214 Free | Free | Free | Free"
+    },
+    {
+      "metric": "Requests",
+      "unpublished": true,
+      "source": "zen",
+      "quote": "DeepSeek V4.1 Flash 1214 Free is free on OpenCode for a limited time"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "varies",
+    "note": "Differs per model. Some have zero retention.",
+    "source": "zen",
+    "quote": "The team is using this time to collect feedback and improve the model"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "OPENCODE_API_KEY"
+    ],
+    "docs": "https://opencode.ai/docs/zen/"
+  },
+  "sources": {
+    "zen": {
+      "title": "OpenCode Zen",
+      "url": "https://opencode.ai/docs/zen/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

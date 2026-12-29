@@ -1,0 +1,88 @@
+{
+  "id": "vercel-blob",
+  "name": "Vercel Blob",
+  "provider": "Vercel",
+  "summary": "File storage for Vercel apps, included in the Hobby plan.",
+  "categories": [
+    "storage"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "files",
+    "upload",
+    "images"
+  ],
+  "signupUrl": "https://vercel.com/signup",
+  "limits": [
+    {
+      "metric": "Storage",
+      "amount": 1,
+      "unit": "GB",
+      "period": "month",
+      "source": "blob",
+      "quote": "Regional Usage-based 1GB/month"
+    },
+    {
+      "metric": "Simple operations (reads)",
+      "amount": 10000,
+      "unit": "operations",
+      "period": "month",
+      "source": "blob",
+      "quote": "Regional Usage-based First 10,000"
+    },
+    {
+      "metric": "Advanced operations (writes)",
+      "amount": 2000,
+      "unit": "operations",
+      "period": "month",
+      "source": "blob",
+      "quote": "Regional Usage-based First 2,000"
+    },
+    {
+      "metric": "Data transfer",
+      "amount": 10,
+      "unit": "GB",
+      "period": "month",
+      "source": "blob",
+      "quote": "Flat Rate CDN | First 10 GB"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "not-allowed",
+    "source": "terms",
+    "quote": "You shall only use the Services under a Hobby plan for your personal or non-commercial use"
+  },
+  "trainsOnData": {
+    "value": "opt-out",
+    "note": "On by default for Hobby. You can turn it off in the team settings.",
+    "source": "terms",
+    "quote": "if you are on a Hobby plan or trial Pro plan, you agree that we may use Your Content to train our artificial intelligence"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "BLOB_READ_WRITE_TOKEN"
+    ],
+    "docs": "https://vercel.com/docs/vercel-blob"
+  },
+  "sources": {
+    "blob": {
+      "title": "Vercel Blob pricing",
+      "url": "https://vercel.com/docs/vercel-blob/usage-and-pricing"
+    },
+    "terms": {
+      "title": "Vercel terms",
+      "url": "https://vercel.com/legal/terms"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

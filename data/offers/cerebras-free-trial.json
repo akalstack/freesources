@@ -1,0 +1,81 @@
+{
+  "id": "cerebras-free-trial",
+  "name": "Cerebras free trial",
+  "provider": "Cerebras",
+  "summary": "$5 to try very fast inference for 30 days.",
+  "categories": [
+    "ai-text"
+  ],
+  "kind": "trial-credit",
+  "expires": "30 days after the credit is granted",
+  "caveats": [
+    "There is no permanent free tier any more."
+  ],
+  "keywords": [
+    "llm",
+    "fast inference"
+  ],
+  "signupUrl": "https://cloud.cerebras.ai/",
+  "limits": [
+    {
+      "metric": "Credit",
+      "scope": "account",
+      "amount": 5,
+      "unit": "USD",
+      "period": "once",
+      "source": "limits",
+      "quote": "$5 in free credits after adding a verified payment method"
+    },
+    {
+      "metric": "Requests",
+      "applies": "gpt-oss-120b",
+      "amount": 5,
+      "unit": "requests",
+      "period": "minute",
+      "source": "limits",
+      "quote": "gpt-oss-120b 5 30K 90K 1M 1M"
+    },
+    {
+      "metric": "Tokens",
+      "applies": "gpt-oss-120b",
+      "amount": 1000000,
+      "unit": "tokens",
+      "period": "day",
+      "source": "limits",
+      "quote": "gpt-oss-120b 5 30K 90K 1M 1M"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "source": "limits",
+    "quote": "after adding a verified payment method"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "limits",
+    "quote": "API and Playground access stop on the Free Trial tier until you purchase credits"
+  },
+  "agent": {
+    "env": [
+      "CEREBRAS_API_KEY"
+    ],
+    "docs": "https://inference-docs.cerebras.ai/quickstart"
+  },
+  "sources": {
+    "limits": {
+      "title": "Cerebras rate limits",
+      "url": "https://inference-docs.cerebras.ai/support/rate-limits"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

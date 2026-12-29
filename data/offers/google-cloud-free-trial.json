@@ -1,0 +1,69 @@
+{
+  "id": "google-cloud-free-trial",
+  "name": "Google Cloud: $300 free trial",
+  "provider": "Google",
+  "summary": "A $300 credit for new Google Cloud customers, to spend in 90 days on most products.",
+  "categories": [
+    "cloud"
+  ],
+  "kind": "trial-credit",
+  "expires": "90 days after sign-up",
+  "caveats": [
+    "The credit cannot pay for the Gemini API in AI Studio, for Antigravity, or for partner AI models.",
+    {
+      "text": "It cannot pay for the Gemini platform (formerly Vertex AI) if you signed up on or after 16 November 2026.",
+      "source": "free",
+      "quote": "services if you sign up for a free trial or upgrade to a paid account on or after **November 16, 2026**"
+    },
+    "Only for people who have never paid for Google Cloud, Maps Platform or Firebase."
+  ],
+  "keywords": [
+    "gcp",
+    "google cloud",
+    "credit"
+  ],
+  "signupUrl": "https://console.cloud.google.com/freetrial",
+  "limits": [
+    {
+      "metric": "Welcome credit",
+      "scope": "customer",
+      "amount": 300,
+      "unit": "USD",
+      "period": "once",
+      "source": "free",
+      "quote": "$300 in free Welcome credit, which is valid for 90 days"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "source": "free",
+    "quote": "you must provide a credit card or other payment method"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "Unless you upgrade to a paid billing account.",
+    "source": "free",
+    "quote": "your Free Trial billing account will be closed and all of its associated projects and resources will be stopped"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://docs.cloud.google.com/free/docs/free-cloud-features"
+  },
+  "sources": {
+    "free": {
+      "title": "Google Cloud free features",
+      "url": "https://docs.cloud.google.com/free/docs/free-cloud-features"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

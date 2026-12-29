@@ -1,0 +1,83 @@
+{
+  "id": "better-stack-free",
+  "name": "Better Stack free plan",
+  "provider": "Better Stack",
+  "summary": "Uptime checks, a status page, logs and error tracking for personal projects.",
+  "categories": [
+    "monitoring"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "uptime",
+    "status page",
+    "logs"
+  ],
+  "signupUrl": "https://betterstack.com/users/sign-up",
+  "limits": [
+    {
+      "metric": "Monitors and heartbeats",
+      "amount": 10,
+      "unit": "monitors",
+      "period": "total",
+      "source": "pricing",
+      "quote": "10 monitors & heartbeats, 1 status page"
+    },
+    {
+      "metric": "Exceptions",
+      "amount": 100000,
+      "unit": "exceptions",
+      "period": "month",
+      "source": "pricing",
+      "quote": "100,000 exceptions per month"
+    },
+    {
+      "metric": "Logs",
+      "note": "Kept for 3 days",
+      "amount": 3,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "3 GB logs retained for 3 days"
+    },
+    {
+      "metric": "Session replays",
+      "amount": 5000,
+      "unit": "replays",
+      "period": "month",
+      "source": "pricing",
+      "quote": "5,000 session replays"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "restricted",
+    "note": "Described as for personal projects.",
+    "source": "pricing",
+    "quote": "Free observability for personal projects"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "BETTERSTACK_API_TOKEN"
+    ],
+    "docs": "https://betterstack.com/docs/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Better Stack pricing",
+      "url": "https://betterstack.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

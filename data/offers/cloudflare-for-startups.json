@@ -1,0 +1,70 @@
+{
+  "id": "cloudflare-for-startups",
+  "name": "Cloudflare for Startups",
+  "provider": "Cloudflare",
+  "summary": "Cloudflare credits for startups, from $10,000 with no funding needed.",
+  "categories": [
+    "cloud",
+    "hosting"
+  ],
+  "kind": "program",
+  "expires": "One year",
+  "caveats": [
+    {
+      "text": "The $10,000 tier is for companies that raised under $1 million.",
+      "source": "startups",
+      "quote": "Under $1M raised"
+    }
+  ],
+  "keywords": [
+    "startup",
+    "workers",
+    "credit"
+  ],
+  "signupUrl": "https://www.cloudflare.com/startups/",
+  "limits": [
+    {
+      "metric": "Credits, bootstrapped",
+      "amount": 10000,
+      "unit": "USD",
+      "period": "once",
+      "source": "startups",
+      "quote": "Get started with $10k in credits to build and launch your product, no minimum funding required"
+    },
+    {
+      "metric": "Credits, maximum",
+      "amount": 350000,
+      "unit": "USD",
+      "period": "once",
+      "source": "startups",
+      "quote": "Receive up to $350,000 in credits for a year"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://www.cloudflare.com/startups/"
+  },
+  "sources": {
+    "startups": {
+      "title": "Cloudflare for Startups",
+      "url": "https://www.cloudflare.com/startups/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

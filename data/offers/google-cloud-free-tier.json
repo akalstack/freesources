@@ -1,0 +1,220 @@
+{
+  "id": "google-cloud-free-tier",
+  "name": "Google Cloud Free Tier",
+  "provider": "Google",
+  "summary": "Monthly free usage of Cloud Run, a small VM, Cloud Storage, BigQuery, Firestore, Pub/Sub and more, with no end date.",
+  "categories": [
+    "cloud",
+    "compute",
+    "storage",
+    "database"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "gcp",
+    "google cloud",
+    "vm",
+    "serverless",
+    "cloud run",
+    "bigquery"
+  ],
+  "signupUrl": "https://console.cloud.google.com/freetrial",
+  "limits": [
+    {
+      "metric": "Requests",
+      "applies": "Cloud Run",
+      "scope": "billing account",
+      "amount": 2000000,
+      "unit": "requests",
+      "period": "month",
+      "source": "free",
+      "quote": "2 million requests per month"
+    },
+    {
+      "metric": "Memory",
+      "applies": "Cloud Run",
+      "scope": "billing account",
+      "amount": 360000,
+      "unit": "GB-seconds",
+      "period": "month",
+      "source": "free",
+      "quote": "360,000 GB-seconds of memory, 180,000 vCPU-seconds of compute time"
+    },
+    {
+      "metric": "CPU",
+      "applies": "Cloud Run",
+      "scope": "billing account",
+      "amount": 180000,
+      "unit": "vCPU-seconds",
+      "period": "month",
+      "source": "free",
+      "quote": "360,000 GB-seconds of memory, 180,000 vCPU-seconds of compute time"
+    },
+    {
+      "metric": "Invocations",
+      "applies": "Cloud Run functions",
+      "scope": "billing account",
+      "amount": 2000000,
+      "unit": "invocations",
+      "period": "month",
+      "source": "free",
+      "quote": "2 million invocations per month"
+    },
+    {
+      "metric": "e2-micro virtual machine",
+      "applies": "Compute Engine",
+      "scope": "billing account",
+      "note": "Only in us-west1, us-central1 or us-east1",
+      "amount": 1,
+      "unit": "instance",
+      "period": "month",
+      "source": "free",
+      "quote": "1 non-preemptible e2-micro VM instance per month in one of the following US regions"
+    },
+    {
+      "metric": "Standard disk",
+      "applies": "Compute Engine",
+      "scope": "billing account",
+      "amount": 30,
+      "unit": "GB",
+      "period": "month",
+      "source": "free",
+      "quote": "30 GB-months standard persistent disk",
+      "note": "Averaged over the month."
+    },
+    {
+      "metric": "Storage",
+      "applies": "Cloud Storage",
+      "scope": "billing account",
+      "amount": 5,
+      "unit": "GB",
+      "period": "month",
+      "source": "free",
+      "quote": "5 GB-months of regional storage (US regions only) per month",
+      "note": "Averaged over the month."
+    },
+    {
+      "metric": "Queries",
+      "applies": "BigQuery",
+      "scope": "billing account",
+      "amount": 1,
+      "unit": "TiB",
+      "period": "month",
+      "source": "free",
+      "quote": "1 TiB of querying per month"
+    },
+    {
+      "metric": "Storage",
+      "applies": "BigQuery",
+      "scope": "billing account",
+      "amount": 10,
+      "unit": "GiB",
+      "period": "month",
+      "source": "free",
+      "quote": "10 GiB of storage per month"
+    },
+    {
+      "metric": "Reads",
+      "applies": "Firestore",
+      "scope": "project",
+      "amount": 50000,
+      "unit": "reads",
+      "period": "day",
+      "source": "free",
+      "quote": "50,000 reads, 20,000 writes, and 20,000 deletes per day per project"
+    },
+    {
+      "metric": "Writes",
+      "applies": "Firestore",
+      "scope": "project",
+      "amount": 20000,
+      "unit": "writes",
+      "period": "day",
+      "source": "free",
+      "quote": "50,000 reads, 20,000 writes, and 20,000 deletes per day per project"
+    },
+    {
+      "metric": "Storage",
+      "applies": "Firestore",
+      "scope": "project",
+      "amount": 1,
+      "unit": "GiB",
+      "period": "total",
+      "source": "free",
+      "quote": "1 GiB of storage per project"
+    },
+    {
+      "metric": "Messages",
+      "applies": "Pub/Sub",
+      "scope": "billing account",
+      "amount": 10,
+      "unit": "GiB",
+      "period": "month",
+      "source": "free",
+      "quote": "10 GiB of messages per month"
+    },
+    {
+      "metric": "Build minutes",
+      "applies": "Cloud Build",
+      "scope": "billing account",
+      "amount": 2500,
+      "unit": "minutes",
+      "period": "month",
+      "source": "free",
+      "quote": "2,500 build-minutes per month"
+    },
+    {
+      "metric": "Images analysed",
+      "applies": "Cloud Vision",
+      "scope": "billing account",
+      "amount": 1000,
+      "unit": "units",
+      "period": "month",
+      "source": "free",
+      "quote": "1,000 units per month"
+    },
+    {
+      "metric": "Log data",
+      "applies": "Cloud Logging",
+      "scope": "project",
+      "amount": 50,
+      "unit": "GiB",
+      "period": "month",
+      "source": "free",
+      "quote": "First 50 GiB of log data per project per month"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "note": "The billing account needs a payment method.",
+    "source": "free",
+    "quote": "A Google Cloud billing account is required to access the Google Cloud Free Tier"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "bills",
+    "note": "On the $300 trial, the credit pays first.",
+    "source": "free",
+    "quote": "If you have a Paid billing account and go beyond those limits, then you will be billed for the overage"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://docs.cloud.google.com/free/docs/free-cloud-features"
+  },
+  "sources": {
+    "free": {
+      "title": "Google Cloud free features",
+      "url": "https://docs.cloud.google.com/free/docs/free-cloud-features"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

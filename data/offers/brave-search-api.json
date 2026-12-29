@@ -1,0 +1,68 @@
+{
+  "id": "brave-search-api",
+  "name": "Brave Search API",
+  "provider": "Brave",
+  "summary": "Web, news and image search from an independent index, with $5 of credit each month.",
+  "categories": [
+    "web-search"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "search",
+    "news",
+    "images",
+    "agent"
+  ],
+  "signupUrl": "https://api-dashboard.search.brave.com/",
+  "limits": [
+    {
+      "metric": "Search credit",
+      "note": "$5 pays for 1,000 searches",
+      "amount": 5,
+      "unit": "USD",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Free credits: $5 every month"
+    },
+    {
+      "metric": "Requests",
+      "applies": "Search",
+      "amount": 50,
+      "unit": "requests",
+      "period": "second",
+      "source": "pricing",
+      "quote": "Capacity: 50 requests per second"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "source": "pricing",
+    "quote": "A credit card is required to subscribe"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "BRAVE_API_KEY"
+    ],
+    "docs": "https://api-dashboard.search.brave.com/documentation"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Brave Search API pricing",
+      "url": "https://api-dashboard.search.brave.com/documentation/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

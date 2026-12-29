@@ -1,0 +1,56 @@
+{
+  "id": "postmark-developer",
+  "name": "Postmark Developer plan",
+  "provider": "ActiveCampaign Postmark",
+  "summary": "100 test emails a month that never expire.",
+  "categories": [
+    "email"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "smtp",
+    "transactional email"
+  ],
+  "signupUrl": "https://account.postmarkapp.com/sign_up",
+  "limits": [
+    {
+      "metric": "Emails",
+      "amount": 100,
+      "unit": "emails",
+      "period": "month",
+      "source": "pricing",
+      "quote": "which includes 100 emails every month"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "Try Postmark Free No Credit Card Required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "POSTMARK_SERVER_TOKEN"
+    ],
+    "docs": "https://postmarkapp.com/developer"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Postmark pricing",
+      "url": "https://postmarkapp.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "vercel-ai-gateway",
+  "name": "Vercel AI Gateway",
+  "provider": "Vercel",
+  "summary": "$5 of credit each month to call models from many providers through one key.",
+  "categories": [
+    "ai-text"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Only for models marked as free-tier eligible.",
+    "The monthly credit ends for good once you buy credits."
+  ],
+  "keywords": [
+    "llm",
+    "router",
+    "ai sdk",
+    "claude",
+    "gpt"
+  ],
+  "signupUrl": "https://vercel.com/signup",
+  "limits": [
+    {
+      "metric": "Credit",
+      "scope": "team",
+      "resets": "Starts with your first request",
+      "amount": 5,
+      "unit": "USD",
+      "period": "month",
+      "source": "pricing",
+      "quote": "$5/month included"
+    },
+    {
+      "metric": "Requests per model",
+      "unpublished": true,
+      "source": "pricing",
+      "quote": "Free tier requests are also rate limited per model, with lower limits than the paid tier"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "pricing",
+    "quote": "If you exceed a limit, AI Gateway returns a 429 error"
+  },
+  "agent": {
+    "env": [
+      "AI_GATEWAY_API_KEY"
+    ],
+    "docs": "https://vercel.com/docs/ai-gateway"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Vercel AI Gateway pricing",
+      "url": "https://vercel.com/docs/ai-gateway/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

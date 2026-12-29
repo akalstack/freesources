@@ -1,0 +1,80 @@
+{
+  "id": "hugging-face-zerogpu",
+  "name": "Hugging Face ZeroGPU",
+  "provider": "Hugging Face",
+  "summary": "Free GPU time for AI demos on Spaces, including image, video and audio models.",
+  "categories": [
+    "gpu",
+    "ai-image"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "gradio",
+    "demo",
+    "image generation",
+    "flux"
+  ],
+  "signupUrl": "https://huggingface.co/join",
+  "limits": [
+    {
+      "metric": "GPU time with a free account",
+      "scope": "account",
+      "resets": "24 hours after your first use",
+      "amount": 5,
+      "unit": "minutes",
+      "period": "day",
+      "source": "zerogpu",
+      "quote": "Free account 5 minutes"
+    },
+    {
+      "metric": "GPU time without an account",
+      "amount": 2,
+      "unit": "minutes",
+      "period": "day",
+      "source": "zerogpu",
+      "quote": "Unauthenticated 2 minutes"
+    },
+    {
+      "metric": "ZeroGPU Spaces you can host",
+      "scope": "account",
+      "note": "Verified email and an account older than 30 days",
+      "amount": 2,
+      "unit": "Spaces",
+      "period": "total",
+      "source": "zerogpu",
+      "quote": "can host up to 2 ZeroGPU Spaces for free"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "note": "A little time is free even without an account.",
+    "source": "zerogpu",
+    "quote": "Unauthenticated 2 minutes"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "HF_TOKEN"
+    ],
+    "docs": "https://huggingface.co/docs/hub/spaces-zerogpu"
+  },
+  "sources": {
+    "zerogpu": {
+      "title": "ZeroGPU docs",
+      "url": "https://huggingface.co/docs/hub/spaces-zerogpu"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

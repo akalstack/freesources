@@ -1,0 +1,68 @@
+{
+  "id": "cartesia-free",
+  "name": "Cartesia free plan",
+  "provider": "Cartesia",
+  "summary": "Low-latency text to speech and speech to text, with a little voice agent credit.",
+  "categories": [
+    "text-to-speech",
+    "speech-to-text",
+    "realtime-voice"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "tts",
+    "sonic",
+    "voice"
+  ],
+  "signupUrl": "https://play.cartesia.ai/sign-up",
+  "limits": [
+    {
+      "metric": "Credits",
+      "note": "One character of speech costs 1 credit",
+      "amount": 20000,
+      "unit": "credits",
+      "period": "month",
+      "source": "pricing",
+      "quote": "The Free plan includes 20,000 credits a month for text to speech and speech to text"
+    },
+    {
+      "metric": "Voice agents",
+      "amount": 1,
+      "unit": "USD",
+      "period": "month",
+      "source": "pricing",
+      "quote": "plus $1 for voice agents"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "not-allowed",
+    "source": "pricing",
+    "quote": "Commercial use needs a paid plan"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "CARTESIA_API_KEY"
+    ],
+    "docs": "https://docs.cartesia.ai/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Cartesia pricing",
+      "url": "https://www.cartesia.ai/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

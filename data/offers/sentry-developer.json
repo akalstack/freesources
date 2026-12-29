@@ -1,0 +1,116 @@
+{
+  "id": "sentry-developer",
+  "name": "Sentry Developer",
+  "provider": "Sentry",
+  "summary": "Error tracking, tracing, logs and session replay for one person.",
+  "categories": [
+    "monitoring"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "New organisations start on a 14-day Business trial, then move to this plan.",
+      "source": "docs",
+      "quote": "New organizations start on a free 14-day Business trial"
+    }
+  ],
+  "keywords": [
+    "errors",
+    "crash reporting",
+    "tracing",
+    "logs"
+  ],
+  "signupUrl": "https://sentry.io/signup/",
+  "limits": [
+    {
+      "metric": "Errors",
+      "amount": 5000,
+      "unit": "errors",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Errors 5,000 50,000"
+    },
+    {
+      "metric": "Spans",
+      "amount": 5000000,
+      "unit": "spans",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Spans 5M"
+    },
+    {
+      "metric": "Session replays",
+      "amount": 50,
+      "unit": "replays",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Session replays 50"
+    },
+    {
+      "metric": "Logs",
+      "amount": 5,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Logs 5 GB"
+    },
+    {
+      "metric": "Uptime monitors",
+      "amount": 1,
+      "unit": "monitor",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Uptime monitors 1"
+    },
+    {
+      "metric": "Cron monitors",
+      "amount": 1,
+      "unit": "monitor",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Cron monitors 1"
+    },
+    {
+      "metric": "Users",
+      "amount": 1,
+      "unit": "user",
+      "period": "total",
+      "source": "pricing",
+      "quote": "One user"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "SENTRY_DSN",
+      "SENTRY_AUTH_TOKEN"
+    ],
+    "docs": "https://docs.sentry.io/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Sentry pricing",
+      "url": "https://sentry.io/pricing/"
+    },
+    "docs": {
+      "title": "Sentry pricing docs",
+      "url": "https://docs.sentry.io/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

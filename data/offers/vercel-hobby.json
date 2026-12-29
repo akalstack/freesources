@@ -1,0 +1,134 @@
+{
+  "id": "vercel-hobby",
+  "name": "Vercel Hobby",
+  "provider": "Vercel",
+  "summary": "Host front ends and functions from Git. Made for Next.js and works with most frameworks. Personal use only.",
+  "categories": [
+    "hosting",
+    "compute"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "nextjs",
+    "frontend",
+    "serverless",
+    "static site"
+  ],
+  "signupUrl": "https://vercel.com/signup",
+  "limits": [
+    {
+      "metric": "Data transfer",
+      "amount": 100,
+      "unit": "GB",
+      "period": "month",
+      "source": "plan",
+      "quote": "Fast Data Transfer … First 100 GB"
+    },
+    {
+      "metric": "CDN requests",
+      "amount": 1000000,
+      "unit": "requests",
+      "period": "month",
+      "source": "plan",
+      "quote": "CDN Requests First 1,000,000"
+    },
+    {
+      "metric": "Function calls",
+      "amount": 1000000,
+      "unit": "calls",
+      "period": "month",
+      "source": "plan",
+      "quote": "Function Invocations First 1,000,000"
+    },
+    {
+      "metric": "Active CPU",
+      "amount": 4,
+      "unit": "CPU hours",
+      "period": "month",
+      "source": "plan",
+      "quote": "Active CPU … 4 CPU-hrs"
+    },
+    {
+      "metric": "Memory",
+      "amount": 360,
+      "unit": "GB-hours",
+      "period": "month",
+      "source": "plan",
+      "quote": "Provisioned Memory … 360 GB-hrs"
+    },
+    {
+      "metric": "Function duration",
+      "scope": "call",
+      "amount": 300,
+      "unit": "seconds",
+      "period": "total",
+      "source": "plan",
+      "quote": "300s (5 minutes)"
+    },
+    {
+      "metric": "Image transformations",
+      "amount": 5000,
+      "unit": "images",
+      "period": "month",
+      "source": "plan",
+      "quote": "Image Transformations … First 5,000"
+    },
+    {
+      "metric": "Deployments",
+      "amount": 100,
+      "unit": "deployments",
+      "period": "day",
+      "source": "plan",
+      "quote": "Deployments per day 100"
+    },
+    {
+      "metric": "Projects",
+      "amount": 200,
+      "unit": "projects",
+      "period": "total",
+      "source": "plan",
+      "quote": "Projects 200"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "not-allowed",
+    "source": "terms",
+    "quote": "You shall only use the Services under a Hobby plan for your personal or non-commercial use"
+  },
+  "trainsOnData": {
+    "value": "opt-out",
+    "note": "On by default for Hobby. You can turn it off in the team settings.",
+    "source": "terms",
+    "quote": "if you are on a Hobby plan or trial Pro plan, you agree that we may use Your Content to train our artificial intelligence"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "plan",
+    "quote": "if you exceed your usage limits on the Hobby plan, you will have to wait until 30 days have passed before you can use the feature again"
+  },
+  "agent": {
+    "env": [
+      "VERCEL_TOKEN"
+    ],
+    "docs": "https://vercel.com/docs",
+    "example": "npx vercel deploy"
+  },
+  "sources": {
+    "plan": {
+      "title": "Vercel Hobby plan",
+      "url": "https://vercel.com/docs/plans/hobby"
+    },
+    "terms": {
+      "title": "Vercel terms",
+      "url": "https://vercel.com/legal/terms"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

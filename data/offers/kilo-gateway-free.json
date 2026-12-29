@@ -1,0 +1,66 @@
+{
+  "id": "kilo-gateway-free",
+  "name": "Kilo Gateway free models",
+  "provider": "Kilo",
+  "summary": "Free models chosen for you by the ID kilo-auto/free, with no credits needed.",
+  "categories": [
+    "ai-text",
+    "ai-coding"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "llm",
+    "router",
+    "coding agent"
+  ],
+  "signupUrl": "https://app.kilo.ai/",
+  "limits": [
+    {
+      "metric": "Requests",
+      "scope": "account, or IP address when signed out",
+      "unpublished": true,
+      "source": "usage",
+      "quote": "Free models share a request allowance"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "models",
+    "quote": "Free with limited capability. No credits required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "varies",
+    "note": "Do not send personal or private data.",
+    "source": "models",
+    "quote": "Auto Free may route your requests to providers that log prompts and outputs and use them to improve their services"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "usage",
+    "quote": "When you exhaust it, the gateway returns HTTP 429"
+  },
+  "agent": {
+    "env": [
+      "KILO_API_KEY"
+    ],
+    "docs": "https://kilo.ai/docs/gateway"
+  },
+  "sources": {
+    "models": {
+      "title": "Kilo models and providers",
+      "url": "https://kilo.ai/docs/gateway/models-and-providers"
+    },
+    "usage": {
+      "title": "Kilo usage and billing",
+      "url": "https://kilo.ai/docs/gateway/usage-and-billing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

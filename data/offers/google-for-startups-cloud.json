@@ -1,0 +1,65 @@
+{
+  "id": "google-for-startups-cloud",
+  "name": "Google for Startups Cloud Program",
+  "provider": "Google",
+  "summary": "Google Cloud credits for startups, from $2,000 before funding up to $350,000.",
+  "categories": [
+    "cloud"
+  ],
+  "kind": "program",
+  "caveats": [
+    "You apply, and Google decides. Agencies, consultancies and personal projects are not accepted."
+  ],
+  "keywords": [
+    "startup",
+    "gcp",
+    "credit"
+  ],
+  "signupUrl": "https://cloud.google.com/startup",
+  "limits": [
+    {
+      "metric": "Credits, funded startups",
+      "note": "The maximum, not the usual amount",
+      "amount": 350000,
+      "unit": "USD",
+      "period": "once",
+      "source": "startup",
+      "quote": "Up to $350,000 in Cloud credits over two years"
+    },
+    {
+      "metric": "Credits, Start tier",
+      "amount": 2000,
+      "unit": "USD",
+      "period": "once",
+      "source": "startup",
+      "quote": "Start ($2k) tier is designed for startups founded in the past 2 years"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://cloud.google.com/startup"
+  },
+  "sources": {
+    "startup": {
+      "title": "Google for Startups Cloud Program",
+      "url": "https://cloud.google.com/startup"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

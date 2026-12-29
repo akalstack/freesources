@@ -1,0 +1,50 @@
+name: Limits
+# Opens every official page and looks for the words behind each limit.
+# It reports what changed in one GitHub issue. It never edits a limit.
+on:
+  schedule:
+    # Off the hour, because GitHub delays or skips schedules at busy times.
+    - cron: '23 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: limits
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Check the official pages
+        id: limits
+        # Exit code 2 means a person needs to look. Anything else is a real failure.
+        run: |
+          code=0
+          npx tsx src/checker/main.ts || code=$?
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+          echo "flagged=$([ "$code" -eq 2 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+      - name: Report in one issue
+        env:
+          FLAGGED: ${{ steps.limits.outputs.flagged }}
+        run: |
+          gh label create limits --description "Limits that need a person to check" --color F5A524 --force
+          # GitHub refuses an issue body over 65,536 characters.
+          head -c 60000 report.md > body.md
+          number=$(gh issue list --label limits --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ "$FLAGGED" = "true" ]; then
+            if [ -n "$number" ]; then gh issue edit "$number" --body-file body.md
+            else gh issue create --title "Limits to check" --label limits --body-file body.md; fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "Every statement was found again."
+          fi

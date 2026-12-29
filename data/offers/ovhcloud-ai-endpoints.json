@@ -1,0 +1,99 @@
+{
+  "id": "ovhcloud-ai-endpoints",
+  "name": "OVHcloud AI Endpoints",
+  "provider": "OVHcloud",
+  "summary": "A few free models hosted in Europe, for text and text to speech. You can call them without an account.",
+  "categories": [
+    "ai-text",
+    "text-to-speech"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Most models in the catalogue are paid. Only those marked Free cost nothing."
+  ],
+  "keywords": [
+    "llm",
+    "tts",
+    "europe",
+    "no signup",
+    "anonymous"
+  ],
+  "signupUrl": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+  "limits": [
+    {
+      "metric": "Requests without a key",
+      "scope": "IP address and model",
+      "amount": 2,
+      "unit": "requests",
+      "period": "minute",
+      "source": "docs",
+      "quote": "Anonymous : 2 requests per minute, per IP and per model"
+    },
+    {
+      "metric": "Requests with a key",
+      "scope": "project and model",
+      "amount": 400,
+      "unit": "requests",
+      "period": "minute",
+      "source": "docs",
+      "quote": "Authenticated with an API access key : 400 requests per minute"
+    },
+    {
+      "metric": "Token price",
+      "applies": "Olala-v1.0-mini-7A1B",
+      "amount": 0,
+      "unit": "EUR",
+      "period": "total",
+      "source": "catalogue",
+      "quote": "Olala-v1.0-mini-7A1B Function Calling Reasoning Streaming Structured Output Free"
+    },
+    {
+      "metric": "Price",
+      "applies": "nvr-tts-en-us (English speech)",
+      "note": "Spanish, Italian and German voices are free too",
+      "amount": 0,
+      "unit": "EUR",
+      "period": "total",
+      "source": "catalogue",
+      "quote": "nvr-tts-en-us Free"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "note": "You can call it with no account at all.",
+    "source": "docs",
+    "quote": "Anonymous : 2 requests per minute, per IP and per model"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "throttles",
+    "source": "docs",
+    "quote": "If you exceed this limit, a 429 error code will be returned"
+  },
+  "agent": {
+    "env": [
+      "OVH_AI_ENDPOINTS_ACCESS_TOKEN"
+    ],
+    "docs": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-getting-started"
+  },
+  "sources": {
+    "docs": {
+      "title": "AI Endpoints getting started",
+      "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-getting-started"
+    },
+    "catalogue": {
+      "title": "AI Endpoints catalogue",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

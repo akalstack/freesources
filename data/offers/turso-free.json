@@ -1,0 +1,96 @@
+{
+  "id": "turso-free",
+  "name": "Turso Free",
+  "provider": "Turso",
+  "summary": "SQLite databases in the cloud, up to 100 of them.",
+  "categories": [
+    "database"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "sqlite",
+    "libsql",
+    "edge"
+  ],
+  "signupUrl": "https://app.turso.tech/signup",
+  "limits": [
+    {
+      "metric": "Databases",
+      "amount": 100,
+      "unit": "databases",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Databases 100 Storage 5GB Monthly Rows Read 500 Million Monthly Rows Written 10 Million"
+    },
+    {
+      "metric": "Storage",
+      "amount": 5,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Databases 100 Storage 5GB Monthly Rows Read 500 Million Monthly Rows Written 10 Million"
+    },
+    {
+      "metric": "Rows read",
+      "amount": 500000000,
+      "unit": "rows",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Databases 100 Storage 5GB Monthly Rows Read 500 Million Monthly Rows Written 10 Million"
+    },
+    {
+      "metric": "Rows written",
+      "amount": 10000000,
+      "unit": "rows",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Databases 100 Storage 5GB Monthly Rows Read 500 Million Monthly Rows Written 10 Million"
+    },
+    {
+      "metric": "Syncs",
+      "amount": 3,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Monthly Syncs 3GB"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "Start free, no credit card required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "usage",
+    "quote": "any query that exceeds these limits will result in a failure, indicated by the BLOCKED error code"
+  },
+  "agent": {
+    "env": [
+      "TURSO_DATABASE_URL",
+      "TURSO_AUTH_TOKEN"
+    ],
+    "docs": "https://docs.turso.tech/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Turso pricing",
+      "url": "https://turso.tech/pricing"
+    },
+    "usage": {
+      "title": "Turso usage and billing",
+      "url": "https://docs.turso.tech/help/usage-and-billing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

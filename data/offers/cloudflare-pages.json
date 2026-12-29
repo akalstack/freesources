@@ -1,0 +1,83 @@
+{
+  "id": "cloudflare-pages",
+  "name": "Cloudflare Pages",
+  "provider": "Cloudflare",
+  "summary": "Host static sites and front ends from Git, with free custom domains.",
+  "categories": [
+    "hosting"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "static site",
+    "jamstack",
+    "frontend"
+  ],
+  "signupUrl": "https://dash.cloudflare.com/sign-up",
+  "limits": [
+    {
+      "metric": "Builds",
+      "scope": "account",
+      "amount": 500,
+      "unit": "builds",
+      "period": "month",
+      "source": "limits",
+      "quote": "Builds per month 500"
+    },
+    {
+      "metric": "Builds at once",
+      "scope": "account",
+      "amount": 1,
+      "unit": "build",
+      "period": "total",
+      "source": "limits",
+      "quote": "1 build at a time"
+    },
+    {
+      "metric": "Files per site",
+      "scope": "site",
+      "amount": 20000,
+      "unit": "files",
+      "period": "total",
+      "source": "limits",
+      "quote": "can contain up to 20,000 files on the Free plan"
+    },
+    {
+      "metric": "Custom domains",
+      "scope": "project",
+      "amount": 100,
+      "unit": "domains",
+      "period": "total",
+      "source": "limits",
+      "quote": "Free Pro Business Enterprise 100 250 500"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "CLOUDFLARE_API_TOKEN"
+    ],
+    "docs": "https://developers.cloudflare.com/pages/"
+  },
+  "sources": {
+    "limits": {
+      "title": "Pages limits",
+      "url": "https://developers.cloudflare.com/pages/platform/limits/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

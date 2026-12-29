@@ -1,0 +1,76 @@
+{
+  "id": "gitlab-free",
+  "name": "GitLab.com Free",
+  "provider": "GitLab",
+  "summary": "Git hosting and CI/CD for up to 5 users per group.",
+  "categories": [
+    "ci"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "git",
+    "ci",
+    "pipelines"
+  ],
+  "signupUrl": "https://gitlab.com/users/sign_up",
+  "limits": [
+    {
+      "metric": "Compute",
+      "scope": "top-level group",
+      "amount": 400,
+      "unit": "minutes",
+      "period": "month",
+      "source": "pricing",
+      "quote": "400 compute minutes per top-level group per month"
+    },
+    {
+      "metric": "Storage",
+      "scope": "project",
+      "amount": 10,
+      "unit": "GiB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "10 GiB adjustable storage per project"
+    },
+    {
+      "metric": "Users",
+      "scope": "top-level group",
+      "amount": 5,
+      "unit": "users",
+      "period": "total",
+      "source": "pricing",
+      "quote": "5 users per top-level group"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "No credit card required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "GITLAB_TOKEN"
+    ],
+    "docs": "https://docs.gitlab.com/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "GitLab pricing",
+      "url": "https://about.gitlab.com/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

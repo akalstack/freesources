@@ -1,0 +1,59 @@
+{
+  "id": "exa",
+  "name": "Exa search API",
+  "provider": "Exa",
+  "summary": "Web search for AI, with $10 of credit every month.",
+  "categories": [
+    "web-search"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "search",
+    "agent",
+    "semantic search"
+  ],
+  "signupUrl": "https://dashboard.exa.ai/",
+  "limits": [
+    {
+      "metric": "Credit",
+      "resets": "First of the month",
+      "note": "Up to 2,500 Lite searches",
+      "amount": 10,
+      "unit": "USD",
+      "period": "month",
+      "source": "pricing",
+      "quote": "your free balance resets to $10 on the first of every month"
+    }
+  ],
+  "card": {
+    "value": "sometimes",
+    "source": "pricing",
+    "quote": "You may be asked to add a card for account verification, but no payment is required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "EXA_API_KEY"
+    ],
+    "docs": "https://exa.ai/docs"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Exa pricing",
+      "url": "https://exa.ai/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

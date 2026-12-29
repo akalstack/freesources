@@ -1,0 +1,57 @@
+{
+  "id": "microsoft-for-startups",
+  "name": "Microsoft for Startups",
+  "provider": "Microsoft",
+  "summary": "Azure credits for startups, up to $150,000.",
+  "categories": [
+    "cloud"
+  ],
+  "kind": "program",
+  "caveats": [
+    "You apply, and the credit unlocks in steps."
+  ],
+  "keywords": [
+    "startup",
+    "azure",
+    "credit"
+  ],
+  "signupUrl": "https://www.microsoft.com/en-us/startups",
+  "limits": [
+    {
+      "metric": "Credits, maximum",
+      "note": "The maximum, not the usual amount",
+      "amount": 150000,
+      "unit": "USD",
+      "period": "once",
+      "source": "startups",
+      "quote": "up to $150K USD in Startup credits"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://www.microsoft.com/en-us/startups"
+  },
+  "sources": {
+    "startups": {
+      "title": "Microsoft for Startups",
+      "url": "https://www.microsoft.com/en-us/startups"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

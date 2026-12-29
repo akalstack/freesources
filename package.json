@@ -1,0 +1,64 @@
+{
+  "name": "@akalstack/freesources",
+  "version": "0.1.0",
+  "description": "Free tiers and free credits for people and AI agents, with exact limits and official sources. Website, MCP server and agent skill.",
+  "license": "MIT",
+  "author": "Akalstack",
+  "homepage": "https://freesources.akalstack.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akalstack/freesources.git"
+  },
+  "bugs": {
+    "url": "https://github.com/akalstack/freesources/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "freesources": "dist/freesources-mcp.mjs"
+  },
+  "files": [
+    "dist",
+    "skills"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "agent-skill",
+    "claude-code",
+    "cursor",
+    "free-tier",
+    "free-credits",
+    "limits",
+    "quotas"
+  ],
+  "scripts": {
+    "validate": "tsx src/checker/validate.ts",
+    "limits": "tsx src/checker/main.ts",
+    "bundle": "tsx scripts/build.ts",
+    "site": "tsx src/site/build.ts",
+    "site:preview": "tsx scripts/preview.ts",
+    "mcp": "tsx src/mcp/server.ts",
+    "cli": "tsx src/cli/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run validate && npm run typecheck && npm test && npm run bundle && npm run site",
+    "prepublishOnly": "npm run check"
+  },
+  "devDependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.1",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}

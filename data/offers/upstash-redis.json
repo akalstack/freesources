@@ -1,0 +1,97 @@
+{
+  "id": "upstash-redis",
+  "name": "Upstash Redis Free",
+  "provider": "Upstash",
+  "summary": "Serverless Redis with a REST API.",
+  "categories": [
+    "database"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "Agents can also get a temporary database with no sign-up. It is deleted after 3 days unless you claim it.",
+      "source": "pricing",
+      "quote": "Unclaimed databases are deleted after 3 days"
+    }
+  ],
+  "keywords": [
+    "redis",
+    "cache",
+    "rate limiting",
+    "key value"
+  ],
+  "signupUrl": "https://console.upstash.com/",
+  "limits": [
+    {
+      "metric": "Commands",
+      "amount": 500000,
+      "unit": "commands",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Free tier includes 250MB data size and 500K commands per month"
+    },
+    {
+      "metric": "Data size",
+      "amount": 250,
+      "unit": "MB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Free tier includes 250MB data size and 500K commands per month"
+    },
+    {
+      "metric": "Bandwidth",
+      "amount": 10,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Free | $0/month | - | 250 MB | 10 GB"
+    },
+    {
+      "metric": "Databases",
+      "scope": "account",
+      "amount": 1,
+      "unit": "database",
+      "period": "total",
+      "source": "pricing",
+      "quote": "A free account can have 1 database"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "note": "Adding a card moves all your free Upstash resources to paid plans.",
+    "source": "billing",
+    "quote": "Upstash does not require a credit card for Free databases"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "UPSTASH_REDIS_REST_URL",
+      "UPSTASH_REDIS_REST_TOKEN"
+    ],
+    "docs": "https://upstash.com/docs/redis",
+    "example": "curl \"$UPSTASH_REDIS_REST_URL/set/foo/bar\" -H \"Authorization: Bearer $UPSTASH_REDIS_REST_TOKEN\""
+  },
+  "sources": {
+    "pricing": {
+      "title": "Upstash Redis pricing",
+      "url": "https://upstash.com/pricing/redis"
+    },
+    "billing": {
+      "title": "Upstash payment methods",
+      "url": "https://upstash.com/docs/common/account/addapaymentmethod"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

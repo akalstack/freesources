@@ -1,0 +1,78 @@
+{
+  "id": "modal-starter",
+  "name": "Modal Starter",
+  "provider": "Modal",
+  "summary": "$30 of serverless compute a month, GPUs included.",
+  "categories": [
+    "gpu",
+    "compute"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "gpu",
+    "python",
+    "inference",
+    "training",
+    "serverless"
+  ],
+  "signupUrl": "https://modal.com/signup",
+  "limits": [
+    {
+      "metric": "Compute credit",
+      "scope": "workspace",
+      "amount": 30,
+      "unit": "USD",
+      "period": "month",
+      "source": "pricing",
+      "quote": "$0 + $30/m compute credits"
+    },
+    {
+      "metric": "Volume storage",
+      "amount": 1,
+      "unit": "TiB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "includes 1 TiB / mo free"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "source": "billing",
+    "quote": "you must have a payment method on file in order to use Modal"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "bills",
+    "note": "You can set a workspace budget.",
+    "source": "pricing",
+    "quote": "usage on the Starter and Team plans is pay-as-you-go"
+  },
+  "agent": {
+    "env": [
+      "MODAL_TOKEN_ID",
+      "MODAL_TOKEN_SECRET"
+    ],
+    "docs": "https://modal.com/docs",
+    "example": "pip install modal && modal setup"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Modal pricing",
+      "url": "https://modal.com/pricing"
+    },
+    "billing": {
+      "title": "Modal billing",
+      "url": "https://modal.com/docs/guide/billing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

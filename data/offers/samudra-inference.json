@@ -1,0 +1,101 @@
+{
+  "id": "samudra-inference",
+  "name": "Samudra Inference free tokens",
+  "provider": "Samudra Corporation",
+  "summary": "DeepSeek V4.1 Flash and gpt-oss-120b free every day through one OpenAI and Anthropic compatible API. Run from Indonesia.",
+  "categories": [
+    "ai-text"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "A reseller: the models run at outside providers, and Samudra is not connected to the model makers.",
+    "A top-up cannot be turned back into money.",
+    "The free quota is a promotion that can change or end at any time."
+  ],
+  "keywords": [
+    "llm",
+    "deepseek",
+    "gpt-oss",
+    "indonesia",
+    "rupiah"
+  ],
+  "signupUrl": "https://inference.samudracorp.web.id/",
+  "limits": [
+    {
+      "metric": "Tokens, without a top-up",
+      "scope": "account",
+      "resets": "00:00 WIB (UTC+7)",
+      "note": "Sign in with a Gmail address, or a GitHub account at least 14 days old",
+      "amount": 1000000,
+      "unit": "tokens",
+      "period": "day",
+      "source": "billing",
+      "quote": "signed in through Google with a `@gmail.com` address | 1 million"
+    },
+    {
+      "metric": "Tokens, with a balance of Rp10.000 or more",
+      "scope": "account",
+      "resets": "00:00 WIB (UTC+7)",
+      "note": "The free tokens never take from that balance",
+      "amount": 7000000,
+      "unit": "tokens",
+      "period": "day",
+      "source": "billing",
+      "quote": "Balance of at least Rp10.000 (about $0.53) | 7 million"
+    },
+    {
+      "metric": "Requests per minute",
+      "note": "The error message states your limit when you hit it",
+      "unpublished": true,
+      "source": "limits",
+      "quote": "Every account has a requests-per-minute limit"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "note": "The 1 million a day needs no payment. The optional top-up is by QRIS, bank transfer or crypto, not card.",
+    "source": "billing",
+    "quote": "Pick a method (QRIS or Virtual Account) and an amount"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "varies",
+    "note": "Samudra says it does not store prompts. It sends them to outside model providers.",
+    "source": "privacy",
+    "quote": "Those providers process the data under their own policies"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "Unless you turn on \"Continue paid\".",
+    "source": "billing",
+    "quote": "Refuse** (default): the request is refused"
+  },
+  "agent": {
+    "env": [
+      "SAMUDRA_API_KEY"
+    ],
+    "docs": "https://samudracorp.web.id/docs/en/",
+    "example": "curl https://samudracorp.web.id/v1/chat/completions \\\n  -H \"Authorization: Bearer $SAMUDRA_API_KEY\" -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"deepseek-v4.1-flash-1214:free\",\"messages\":[{\"role\":\"user\",\"content\":\"Hello\"}]}'"
+  },
+  "sources": {
+    "billing": {
+      "title": "Samudra billing docs",
+      "url": "https://samudracorp.web.id/docs/en/billing/index.md"
+    },
+    "limits": {
+      "title": "Samudra limits docs",
+      "url": "https://samudracorp.web.id/docs/en/limits/index.md"
+    },
+    "privacy": {
+      "title": "Samudra privacy policy",
+      "url": "https://samudracorp.web.id/privacy/en/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "jina-ai",
+  "name": "Jina AI free key",
+  "provider": "Jina AI",
+  "summary": "One key for embeddings, reranking, web search and page reading, with 10 million free tokens.",
+  "categories": [
+    "embeddings",
+    "web-search"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "A person must create the key. Jina gives no free tokens to keys made by a bot, script or AI agent.",
+    "Some models have a non-commercial licence if you run them yourself."
+  ],
+  "keywords": [
+    "rag",
+    "reader",
+    "scrape",
+    "rerank",
+    "vectors"
+  ],
+  "signupUrl": "https://jina.ai/api-key/",
+  "limits": [
+    {
+      "metric": "Tokens",
+      "scope": "key",
+      "amount": 10000000,
+      "unit": "tokens",
+      "period": "once",
+      "source": "key",
+      "quote": "Create a free API key with 10M free tokens"
+    },
+    {
+      "metric": "Requests",
+      "scope": "key",
+      "applies": "Embeddings",
+      "amount": 100,
+      "unit": "requests",
+      "period": "minute",
+      "source": "limits",
+      "quote": "Free 100 RPM / 100,000 TPM"
+    },
+    {
+      "metric": "Tokens",
+      "scope": "key",
+      "applies": "Embeddings",
+      "amount": 100000,
+      "unit": "tokens",
+      "period": "minute",
+      "source": "limits",
+      "quote": "Free 100 RPM / 100,000 TPM"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "JINA_API_KEY"
+    ],
+    "docs": "https://docs.jina.ai/"
+  },
+  "sources": {
+    "key": {
+      "title": "Jina API key",
+      "url": "https://jina.ai/api-key/"
+    },
+    "limits": {
+      "title": "Jina embeddings",
+      "url": "https://jina.ai/embeddings/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

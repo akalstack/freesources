@@ -1,0 +1,68 @@
+{
+  "id": "google-antigravity",
+  "name": "Google Antigravity: Individual plan",
+  "provider": "Google",
+  "summary": "Google's coding agent app, CLI and IDE extensions at $0, with the Gemini Helium and Hydrogen models and a weekly quota.",
+  "categories": [
+    "ai-coding"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Limits follow the work done, so long agent runs use the quota faster.",
+    "Google Workspace accounts are not covered by this plan."
+  ],
+  "keywords": [
+    "coding agent",
+    "ide",
+    "gemini",
+    "cli"
+  ],
+  "signupUrl": "https://antigravity.google/download",
+  "limits": [
+    {
+      "metric": "Agent usage",
+      "scope": "account",
+      "resets": "Weekly",
+      "note": "Google gives no number. See Settings > Usage, or /usage in the CLI.",
+      "unpublished": true,
+      "source": "plans",
+      "quote": "Free and Google AI Plus Weekly rate limit Gemini Helium and Gemini Hydrogen"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "Experience Antigravity without a subscription plan"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "Paid overages are not available on the free plan.",
+    "source": "plans",
+    "quote": "When overages are turned off, requests wait until baseline quota refreshes"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://antigravity.google/docs/plans"
+  },
+  "sources": {
+    "plans": {
+      "title": "Antigravity plans and quotas",
+      "url": "https://antigravity.google/docs/plans"
+    },
+    "pricing": {
+      "title": "Antigravity pricing",
+      "url": "https://antigravity.google/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

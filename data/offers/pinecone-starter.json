@@ -1,0 +1,91 @@
+{
+  "id": "pinecone-starter",
+  "name": "Pinecone Starter",
+  "provider": "Pinecone",
+  "summary": "Managed vector database with embedding and reranking built in.",
+  "categories": [
+    "vector-database",
+    "embeddings"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "rag",
+    "semantic search",
+    "rerank"
+  ],
+  "signupUrl": "https://app.pinecone.io/",
+  "limits": [
+    {
+      "metric": "Storage",
+      "amount": 2,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Storage | Up to 2 GB"
+    },
+    {
+      "metric": "Write units",
+      "amount": 2000000,
+      "unit": "units",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Write Units | Up to 2M/mo"
+    },
+    {
+      "metric": "Read units",
+      "amount": 1000000,
+      "unit": "units",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Read Units | Up to 1M/mo"
+    },
+    {
+      "metric": "Embedding tokens",
+      "scope": "model",
+      "note": "Doubled to 10M until 31 December 2026",
+      "amount": 5000000,
+      "unit": "tokens",
+      "period": "month",
+      "source": "pricing",
+      "quote": "5M tokens/mo incl."
+    },
+    {
+      "metric": "Rerank requests",
+      "applies": "bge-reranker-v2-m3",
+      "amount": 500,
+      "unit": "requests",
+      "period": "month",
+      "source": "pricing",
+      "quote": "500 requests/mo incl."
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "PINECONE_API_KEY"
+    ],
+    "docs": "https://docs.pinecone.io/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Pinecone pricing",
+      "url": "https://www.pinecone.io/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

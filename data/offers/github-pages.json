@@ -1,0 +1,77 @@
+{
+  "id": "github-pages",
+  "name": "GitHub Pages",
+  "provider": "GitHub",
+  "summary": "Host a static site from a repository.",
+  "categories": [
+    "hosting"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "static site",
+    "blog",
+    "docs"
+  ],
+  "signupUrl": "https://github.com/signup",
+  "limits": [
+    {
+      "metric": "Bandwidth",
+      "scope": "site",
+      "note": "A soft limit",
+      "amount": 100,
+      "unit": "GB",
+      "period": "month",
+      "source": "limits",
+      "quote": "soft bandwidth limit of 100 GB per month"
+    },
+    {
+      "metric": "Site size",
+      "scope": "site",
+      "amount": 1,
+      "unit": "GB",
+      "period": "total",
+      "source": "limits",
+      "quote": "Published GitHub Pages sites may be no larger than 1 GB"
+    },
+    {
+      "metric": "Builds",
+      "scope": "site",
+      "note": "Does not apply to your own Actions workflow",
+      "amount": 10,
+      "unit": "builds",
+      "period": "hour",
+      "source": "limits",
+      "quote": "soft limit of 10 builds per hour"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "restricted",
+    "note": "No online shops, SaaS, or sites mainly for sales.",
+    "source": "limits",
+    "quote": "not intended for or allowed to be used as a free web-hosting service to run your online business, e-commerce site"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://docs.github.com/en/pages"
+  },
+  "sources": {
+    "limits": {
+      "title": "GitHub Pages limits",
+      "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

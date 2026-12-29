@@ -1,0 +1,94 @@
+{
+  "id": "cloudflare-kv",
+  "name": "Cloudflare Workers KV",
+  "provider": "Cloudflare",
+  "summary": "A key-value store, read quickly from anywhere.",
+  "categories": [
+    "database"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "key value",
+    "cache",
+    "session"
+  ],
+  "signupUrl": "https://dash.cloudflare.com/sign-up",
+  "limits": [
+    {
+      "metric": "Reads",
+      "resets": "00:00 UTC",
+      "amount": 100000,
+      "unit": "reads",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Keys read 100,000 / day"
+    },
+    {
+      "metric": "Writes",
+      "resets": "00:00 UTC",
+      "amount": 1000,
+      "unit": "writes",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Keys written 1,000 / day"
+    },
+    {
+      "metric": "Deletes",
+      "resets": "00:00 UTC",
+      "amount": 1000,
+      "unit": "deletes",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Keys deleted 1,000 / day"
+    },
+    {
+      "metric": "List requests",
+      "resets": "00:00 UTC",
+      "amount": 1000,
+      "unit": "requests",
+      "period": "day",
+      "source": "pricing",
+      "quote": "List requests 1,000 / day"
+    },
+    {
+      "metric": "Storage",
+      "scope": "account",
+      "amount": 1,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Stored data 1 GB"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "pricing",
+    "quote": "If you exceed any one of these limits, further operations of that type will fail with an error"
+  },
+  "agent": {
+    "env": [
+      "CLOUDFLARE_API_TOKEN"
+    ],
+    "docs": "https://developers.cloudflare.com/kv/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Workers KV pricing",
+      "url": "https://developers.cloudflare.com/kv/platform/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "tavily",
+  "name": "Tavily search API",
+  "provider": "Tavily",
+  "summary": "Web search, extract and crawl made for AI agents.",
+  "categories": [
+    "web-search"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "search",
+    "agent",
+    "rag",
+    "scrape"
+  ],
+  "signupUrl": "https://app.tavily.com/",
+  "limits": [
+    {
+      "metric": "Credits",
+      "amount": 1000,
+      "unit": "credits",
+      "period": "month",
+      "source": "credits",
+      "quote": "You get 1,000 free API Credits every month"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "credits",
+    "quote": "No credit card required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "TAVILY_API_KEY"
+    ],
+    "docs": "https://docs.tavily.com/"
+  },
+  "sources": {
+    "credits": {
+      "title": "Tavily credits",
+      "url": "https://docs.tavily.com/documentation/api-credits"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

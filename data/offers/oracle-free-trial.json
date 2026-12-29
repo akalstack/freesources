@@ -1,0 +1,61 @@
+{
+  "id": "oracle-free-trial",
+  "name": "Oracle Cloud $300 trial",
+  "provider": "Oracle",
+  "summary": "$300 to try any Oracle Cloud service for 30 days.",
+  "categories": [
+    "cloud"
+  ],
+  "kind": "trial-credit",
+  "expires": "30 days",
+  "keywords": [
+    "oci",
+    "credit"
+  ],
+  "signupUrl": "https://signup.oraclecloud.com/",
+  "limits": [
+    {
+      "metric": "Credit",
+      "amount": 300,
+      "unit": "USD",
+      "period": "once",
+      "source": "tier",
+      "quote": "provides you with $300 of cloud credits that are valid for up to 30 days"
+    }
+  ],
+  "card": {
+    "value": "required",
+    "note": "Used to check who you are. Not charged unless you upgrade.",
+    "source": "tier",
+    "quote": "most users need a mobile phone number and a credit card to create an account"
+  },
+  "phone": {
+    "value": "required",
+    "source": "tier",
+    "quote": "most users need a mobile phone number and a credit card to create an account"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "Always Free resources keep running.",
+    "source": "tier",
+    "quote": "Paid resources that were provisioned with your credits during your free trial are reclaimed by Oracle unless you upgrade your account"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://docs.oracle.com/iaas/"
+  },
+  "sources": {
+    "tier": {
+      "title": "Oracle Cloud Free Tier",
+      "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

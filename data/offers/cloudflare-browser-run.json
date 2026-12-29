@@ -1,0 +1,67 @@
+{
+  "id": "cloudflare-browser-run",
+  "name": "Cloudflare Browser Run",
+  "provider": "Cloudflare",
+  "summary": "Headless Chrome in the cloud for screenshots, PDFs and scraping. Formerly Browser Rendering.",
+  "categories": [
+    "web-search",
+    "compute"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "headless browser",
+    "screenshot",
+    "puppeteer",
+    "playwright",
+    "pdf"
+  ],
+  "signupUrl": "https://dash.cloudflare.com/sign-up",
+  "limits": [
+    {
+      "metric": "Browser time",
+      "amount": 10,
+      "unit": "minutes",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Browser hours 10 minutes per day"
+    },
+    {
+      "metric": "Browsers at once",
+      "amount": 3,
+      "unit": "browsers",
+      "period": "total",
+      "source": "pricing",
+      "quote": "3 browsers 10 browsers"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "CLOUDFLARE_ACCOUNT_ID",
+      "CLOUDFLARE_API_TOKEN"
+    ],
+    "docs": "https://developers.cloudflare.com/browser-run/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Browser Run pricing",
+      "url": "https://developers.cloudflare.com/browser-run/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

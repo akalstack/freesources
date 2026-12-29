@@ -1,0 +1,114 @@
+{
+  "id": "github-actions",
+  "name": "GitHub Actions",
+  "provider": "GitHub",
+  "summary": "CI and automation. Free on standard runners for public repositories, with a monthly amount for private ones.",
+  "categories": [
+    "ci"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "GitHub now counts included usage in dollars, not in 2,000 minutes.",
+      "source": "billing",
+      "quote": "GitHub Free | 500 MB | $12 USD | 10 GB"
+    },
+    "Larger runners are always billed, public repositories too."
+  ],
+  "keywords": [
+    "ci",
+    "cd",
+    "build",
+    "workflow",
+    "cron"
+  ],
+  "signupUrl": "https://github.com/signup",
+  "limits": [
+    {
+      "metric": "Public repositories, standard runners",
+      "amount": "unlimited",
+      "unit": "minutes",
+      "period": "month",
+      "source": "billing",
+      "quote": "Standard GitHub-hosted runners in public repositories"
+    },
+    {
+      "metric": "Included compute, private repositories",
+      "scope": "account",
+      "resets": "Start of each billing cycle",
+      "note": "A standard Linux runner uses $0.006 a minute",
+      "amount": 12,
+      "unit": "USD",
+      "period": "month",
+      "source": "limits",
+      "quote": "GitHub Free 500 MB $12 USD 10 GB"
+    },
+    {
+      "metric": "Artifact storage",
+      "scope": "account",
+      "note": "Shared with GitHub Packages",
+      "amount": 500,
+      "unit": "MB",
+      "period": "total",
+      "source": "limits",
+      "quote": "GitHub Free 500 MB $12 USD 10 GB"
+    },
+    {
+      "metric": "Cache storage",
+      "scope": "repository",
+      "amount": 10,
+      "unit": "GB",
+      "period": "total",
+      "source": "limits",
+      "quote": "GitHub Free 500 MB $12 USD 10 GB"
+    },
+    {
+      "metric": "Jobs at once",
+      "scope": "account",
+      "note": "Up to 5 of them on macOS",
+      "amount": 20,
+      "unit": "jobs",
+      "period": "total",
+      "source": "limits",
+      "quote": "Standard GitHub-hosted runner Free 20 5"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "billing",
+    "quote": "If your account does not have a valid payment method on file, usage is blocked once you consume the included compute usage"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "depends",
+    "note": "Blocks without a payment method. Bills with one, up to your budget.",
+    "source": "billing",
+    "quote": "If your account does not have a valid payment method on file, usage is blocked once you consume the included compute usage"
+  },
+  "agent": {
+    "env": [
+      "GITHUB_TOKEN"
+    ],
+    "docs": "https://docs.github.com/en/actions"
+  },
+  "sources": {
+    "limits": {
+      "title": "GitHub Actions limits",
+      "url": "https://docs.github.com/en/actions/reference/limits"
+    },
+    "billing": {
+      "title": "GitHub Actions billing",
+      "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

@@ -1,0 +1,193 @@
+{
+  "id": "groq",
+  "name": "Groq free plan",
+  "provider": "Groq",
+  "summary": "Very fast open models for text, speech to text and text to speech, through an OpenAI-compatible API.",
+  "categories": [
+    "ai-text",
+    "speech-to-text",
+    "text-to-speech"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Groq calls its table a summary with possible exceptions. The exact limits for your organisation are on the limits page in your account."
+  ],
+  "keywords": [
+    "llm",
+    "fast inference",
+    "whisper",
+    "gpt-oss",
+    "tts"
+  ],
+  "signupUrl": "https://console.groq.com/keys",
+  "limits": [
+    {
+      "metric": "Requests",
+      "applies": "openai/gpt-oss-120b",
+      "scope": "organization",
+      "amount": 10,
+      "unit": "requests",
+      "period": "minute",
+      "source": "limits",
+      "quote": "openai/gpt-oss-120b 10 100 8K 200K"
+    },
+    {
+      "metric": "Requests",
+      "applies": "openai/gpt-oss-120b",
+      "scope": "organization",
+      "amount": 100,
+      "unit": "requests",
+      "period": "day",
+      "source": "limits",
+      "quote": "openai/gpt-oss-120b 10 100 8K 200K"
+    },
+    {
+      "metric": "Tokens",
+      "applies": "openai/gpt-oss-120b",
+      "scope": "organization",
+      "amount": 8000,
+      "unit": "tokens",
+      "period": "minute",
+      "source": "limits",
+      "quote": "openai/gpt-oss-120b 10 100 8K 200K"
+    },
+    {
+      "metric": "Tokens",
+      "applies": "openai/gpt-oss-120b",
+      "scope": "organization",
+      "amount": 200000,
+      "unit": "tokens",
+      "period": "day",
+      "source": "limits",
+      "quote": "openai/gpt-oss-120b 10 100 8K 200K"
+    },
+    {
+      "metric": "Requests",
+      "applies": "qwen/qwen3.8-27b",
+      "scope": "organization",
+      "amount": 10,
+      "unit": "requests",
+      "period": "minute",
+      "source": "limits",
+      "quote": "qwen/qwen3.8-27b 10 100 8K 200K"
+    },
+    {
+      "metric": "Requests",
+      "applies": "qwen/qwen3.8-27b",
+      "scope": "organization",
+      "amount": 100,
+      "unit": "requests",
+      "period": "day",
+      "source": "limits",
+      "quote": "qwen/qwen3.8-27b 10 100 8K 200K"
+    },
+    {
+      "metric": "Tokens",
+      "applies": "qwen/qwen3.8-27b",
+      "scope": "organization",
+      "amount": 8000,
+      "unit": "tokens",
+      "period": "minute",
+      "source": "limits",
+      "quote": "qwen/qwen3.8-27b 10 100 8K 200K"
+    },
+    {
+      "metric": "Tokens",
+      "applies": "qwen/qwen3.8-27b",
+      "scope": "organization",
+      "amount": 200000,
+      "unit": "tokens",
+      "period": "day",
+      "source": "limits",
+      "quote": "qwen/qwen3.8-27b 10 100 8K 200K"
+    },
+    {
+      "metric": "Audio",
+      "applies": "whisper-large-v3-turbo",
+      "scope": "organization",
+      "amount": 7200,
+      "unit": "seconds of audio",
+      "period": "day",
+      "source": "limits",
+      "quote": "whisper-large-v3-turbo 10 100 - - 1.8K 7.2K"
+    },
+    {
+      "metric": "Audio",
+      "applies": "whisper-large-v3-turbo",
+      "scope": "organization",
+      "amount": 1800,
+      "unit": "seconds of audio",
+      "period": "hour",
+      "source": "limits",
+      "quote": "whisper-large-v3-turbo 10 100 - - 1.8K 7.2K"
+    },
+    {
+      "metric": "Requests",
+      "applies": "whisper-large-v3-turbo",
+      "scope": "organization",
+      "amount": 100,
+      "unit": "requests",
+      "period": "day",
+      "source": "limits",
+      "quote": "whisper-large-v3-turbo 10 100 - - 1.8K 7.2K"
+    },
+    {
+      "metric": "Requests",
+      "applies": "canopylabs/orpheus-v1-english",
+      "scope": "organization",
+      "amount": 100,
+      "unit": "requests",
+      "period": "day",
+      "source": "limits",
+      "quote": "canopylabs/orpheus-v1-english 10 100 1.2K 3.6K"
+    },
+    {
+      "metric": "Tokens",
+      "applies": "canopylabs/orpheus-v1-english",
+      "scope": "organization",
+      "amount": 3600,
+      "unit": "tokens",
+      "period": "day",
+      "source": "limits",
+      "quote": "canopylabs/orpheus-v1-english 10 100 1.2K 3.6K"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "billing",
+    "quote": "To upgrade from the Free tier to the Developer tier, you'll need to provide a valid payment method"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "limits",
+    "quote": "When you exceed rate limits, our API returns a 429 Too Many Requests HTTP status code"
+  },
+  "agent": {
+    "env": [
+      "GROQ_API_KEY"
+    ],
+    "docs": "https://console.groq.com/docs/quickstart",
+    "example": "curl https://api.groq.com/openai/v1/chat/completions \\\n  -H \"Authorization: Bearer $GROQ_API_KEY\" -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"openai/gpt-oss-120b\",\"messages\":[{\"role\":\"user\",\"content\":\"Hello\"}]}'"
+  },
+  "sources": {
+    "limits": {
+      "title": "Groq rate limits",
+      "url": "https://console.groq.com/docs/rate-limits"
+    },
+    "billing": {
+      "title": "Groq billing FAQ",
+      "url": "https://console.groq.com/docs/billing-faqs"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

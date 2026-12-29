@@ -1,0 +1,93 @@
+{
+  "id": "aws-dynamodb",
+  "name": "Amazon DynamoDB",
+  "provider": "Amazon Web Services",
+  "summary": "A NoSQL database with an always-free monthly amount.",
+  "categories": [
+    "database"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "The free amount is for provisioned capacity on the Standard table class, not on-demand."
+  ],
+  "keywords": [
+    "nosql",
+    "key value",
+    "aws"
+  ],
+  "signupUrl": "https://aws.amazon.com/dynamodb/",
+  "limits": [
+    {
+      "metric": "Storage",
+      "scope": "Region",
+      "amount": 25,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "25 GB of data storage"
+    },
+    {
+      "metric": "Provisioned write capacity",
+      "scope": "Region",
+      "amount": 25,
+      "unit": "write units",
+      "period": "month",
+      "source": "pricing",
+      "quote": "25 WCUs, 25 RCUs"
+    },
+    {
+      "metric": "Provisioned read capacity",
+      "scope": "Region",
+      "amount": 25,
+      "unit": "read units",
+      "period": "month",
+      "source": "pricing",
+      "quote": "25 WCUs, 25 RCUs"
+    },
+    {
+      "metric": "Stream reads",
+      "amount": 2500000,
+      "unit": "requests",
+      "period": "month",
+      "source": "pricing",
+      "quote": "2.5 million stream read requests"
+    }
+  ],
+  "card": {
+    "value": "sometimes",
+    "note": "AWS may ask for one to check who you are.",
+    "source": "faq",
+    "quote": "A payment method isn't required to sign up for most new customers"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY"
+    ],
+    "docs": "https://docs.aws.amazon.com/amazondynamodb/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "DynamoDB pricing",
+      "url": "https://aws.amazon.com/dynamodb/pricing/"
+    },
+    "faq": {
+      "title": "AWS Free Tier FAQ",
+      "url": "https://aws.amazon.com/free/free-tier-faqs/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

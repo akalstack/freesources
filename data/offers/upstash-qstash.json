@@ -1,0 +1,86 @@
+{
+  "id": "upstash-qstash",
+  "name": "Upstash QStash Free",
+  "provider": "Upstash",
+  "summary": "Message queue and scheduler that calls your HTTP endpoints.",
+  "categories": [
+    "queue"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "cron",
+    "background jobs",
+    "scheduler"
+  ],
+  "signupUrl": "https://console.upstash.com/",
+  "limits": [
+    {
+      "metric": "Messages",
+      "amount": 1000,
+      "unit": "messages",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Messages/day 1,000"
+    },
+    {
+      "metric": "Active schedules",
+      "amount": 10,
+      "unit": "schedules",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Active schedules 10 1000"
+    },
+    {
+      "metric": "Message size",
+      "amount": 1,
+      "unit": "MB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Max message size 1 MB"
+    },
+    {
+      "metric": "Bandwidth",
+      "amount": 50,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Max bandwidth 50 GB"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "note": "Adding a card moves all your free Upstash resources to paid plans.",
+    "source": "billing",
+    "quote": "Adding your first payment method moves every free resource on the account to its paid plan"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "QSTASH_TOKEN"
+    ],
+    "docs": "https://upstash.com/docs/qstash"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Upstash QStash pricing",
+      "url": "https://upstash.com/pricing/qstash"
+    },
+    "billing": {
+      "title": "Upstash payment methods",
+      "url": "https://upstash.com/docs/common/account/addapaymentmethod"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

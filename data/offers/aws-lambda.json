@@ -1,0 +1,71 @@
+{
+  "id": "aws-lambda",
+  "name": "AWS Lambda",
+  "provider": "Amazon Web Services",
+  "summary": "Run code without servers. Always free up to a monthly amount.",
+  "categories": [
+    "compute"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "serverless",
+    "functions",
+    "aws"
+  ],
+  "signupUrl": "https://aws.amazon.com/lambda/",
+  "limits": [
+    {
+      "metric": "Requests",
+      "amount": 1000000,
+      "unit": "requests",
+      "period": "month",
+      "source": "pricing",
+      "quote": "one million requests and 400,000 GB-seconds per month"
+    },
+    {
+      "metric": "Compute",
+      "amount": 400000,
+      "unit": "GB-seconds",
+      "period": "month",
+      "source": "pricing",
+      "quote": "one million requests and 400,000 GB-seconds per month"
+    }
+  ],
+  "card": {
+    "value": "sometimes",
+    "note": "AWS may ask for one to check who you are.",
+    "source": "faq",
+    "quote": "A payment method isn't required to sign up for most new customers"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY"
+    ],
+    "docs": "https://docs.aws.amazon.com/lambda/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Lambda pricing",
+      "url": "https://aws.amazon.com/lambda/pricing/"
+    },
+    "faq": {
+      "title": "AWS Free Tier FAQ",
+      "url": "https://aws.amazon.com/free/free-tier-faqs/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

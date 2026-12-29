@@ -1,0 +1,62 @@
+{
+  "id": "mistral-free-mode",
+  "name": "Mistral Free mode (Vibe)",
+  "provider": "Mistral AI",
+  "summary": "Mistral's chat and coding agent, Vibe, with limited use at no cost. The API is not included.",
+  "categories": [
+    "ai-coding",
+    "ai-text"
+  ],
+  "kind": "always-free",
+  "notice": {
+    "text": "Free mode no longer includes API usage. The API needs a paid plan or prepaid credits.",
+    "source": "plans",
+    "quote": "Free mode includes only Vibe usage"
+  },
+  "keywords": [
+    "le chat",
+    "coding agent",
+    "cli",
+    "mistral"
+  ],
+  "signupUrl": "https://chat.mistral.ai/",
+  "limits": [
+    {
+      "metric": "Messages, web searches and coding sessions",
+      "unpublished": true,
+      "source": "pricing",
+      "quote": "Limited messages and web searches"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://docs.mistral.ai/getting-started/quickstarts/vibe-code"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Mistral pricing",
+      "url": "https://mistral.ai/pricing/"
+    },
+    "plans": {
+      "title": "Mistral subscriptions",
+      "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

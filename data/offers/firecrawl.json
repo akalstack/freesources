@@ -1,0 +1,82 @@
+{
+  "id": "firecrawl",
+  "name": "Firecrawl free plan",
+  "provider": "Firecrawl",
+  "summary": "Turn web pages into clean Markdown for AI. Scrape, crawl, map and search.",
+  "categories": [
+    "web-search"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "scrape",
+    "crawl",
+    "markdown",
+    "agent"
+  ],
+  "signupUrl": "https://www.firecrawl.dev/",
+  "limits": [
+    {
+      "metric": "Credits",
+      "note": "One page is usually one credit",
+      "amount": 1000,
+      "unit": "credits",
+      "period": "month",
+      "source": "pricing",
+      "quote": "1,000 credits every month, refreshed monthly"
+    },
+    {
+      "metric": "Requests",
+      "applies": "scrape, map and search",
+      "amount": 10,
+      "unit": "requests",
+      "period": "minute",
+      "source": "billing",
+      "quote": "Rate limits of 10 requests per minute"
+    },
+    {
+      "metric": "Browsers at once",
+      "amount": 2,
+      "unit": "browsers",
+      "period": "total",
+      "source": "billing",
+      "quote": "2 concurrent browsers"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "refreshed monthly, no credit card required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "billing",
+    "quote": "Without a card on file, requests return an HTTP 402 once the monthly allotment runs out"
+  },
+  "agent": {
+    "env": [
+      "FIRECRAWL_API_KEY"
+    ],
+    "docs": "https://docs.firecrawl.dev/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Firecrawl pricing",
+      "url": "https://www.firecrawl.dev/pricing"
+    },
+    "billing": {
+      "title": "Firecrawl billing",
+      "url": "https://docs.firecrawl.dev/billing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

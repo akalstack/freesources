@@ -1,0 +1,57 @@
+{
+  "id": "github-copilot-maintainer",
+  "name": "GitHub Copilot Pro for maintainers and teachers",
+  "provider": "GitHub",
+  "summary": "Copilot Pro at no cost for verified teachers and maintainers of popular open source projects.",
+  "categories": [
+    "ai-coding"
+  ],
+  "kind": "program",
+  "caveats": [
+    "GitHub decides who qualifies. \"Popular\" is not defined."
+  ],
+  "keywords": [
+    "open source",
+    "teacher",
+    "education"
+  ],
+  "signupUrl": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers",
+  "limits": [
+    {
+      "metric": "Copilot Pro price",
+      "scope": "person",
+      "amount": 0,
+      "unit": "USD",
+      "period": "month",
+      "source": "plan",
+      "quote": "Get free access to Copilot Pro as a verified teacher or open-source maintainer"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers"
+  },
+  "sources": {
+    "plan": {
+      "title": "Copilot Pro for teachers and maintainers",
+      "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

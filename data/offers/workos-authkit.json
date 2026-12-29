@@ -1,0 +1,60 @@
+{
+  "id": "workos-authkit",
+  "name": "WorkOS AuthKit",
+  "provider": "WorkOS",
+  "summary": "User management, free for the first million active users.",
+  "categories": [
+    "auth"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Enterprise SSO and directory sync cost extra per connection."
+  ],
+  "keywords": [
+    "login",
+    "sso",
+    "users",
+    "oauth"
+  ],
+  "signupUrl": "https://dashboard.workos.com/signup",
+  "limits": [
+    {
+      "metric": "Monthly active users",
+      "amount": 1000000,
+      "unit": "users",
+      "period": "month",
+      "source": "pricing",
+      "quote": "First 1 million monthly active users free"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "WORKOS_API_KEY",
+      "WORKOS_CLIENT_ID"
+    ],
+    "docs": "https://workos.com/docs"
+  },
+  "sources": {
+    "pricing": {
+      "title": "WorkOS pricing",
+      "url": "https://workos.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

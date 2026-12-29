@@ -1,0 +1,97 @@
+{
+  "id": "openrouter-free-models",
+  "name": "OpenRouter free models",
+  "provider": "OpenRouter",
+  "summary": "More than 25 free models behind one OpenAI-compatible API. Use model IDs that end in :free.",
+  "categories": [
+    "ai-text"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Failed attempts count towards the daily cap.",
+    "A fallback to a paid model is billed."
+  ],
+  "keywords": [
+    "llm",
+    "deepseek",
+    "qwen",
+    "llama",
+    "router"
+  ],
+  "signupUrl": "https://openrouter.ai/sign-up",
+  "limits": [
+    {
+      "metric": "Requests",
+      "scope": "account",
+      "amount": 20,
+      "unit": "requests",
+      "period": "minute",
+      "source": "pricing",
+      "quote": "Free models are capped at 20 requests per minute and 50 per day, rising to 1,000 per day once your account has bought at least $10 of credits"
+    },
+    {
+      "metric": "Requests",
+      "scope": "account",
+      "resets": "Each UTC day",
+      "amount": 50,
+      "unit": "requests",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Free models are capped at 20 requests per minute and 50 per day, rising to 1,000 per day once your account has bought at least $10 of credits"
+    },
+    {
+      "metric": "Requests after buying $10 of credits",
+      "scope": "account",
+      "amount": 1000,
+      "unit": "requests",
+      "period": "day",
+      "source": "pricing",
+      "quote": "Free models are capped at 20 requests per minute and 50 per day, rising to 1,000 per day once your account has bought at least $10 of credits"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "free",
+    "quote": "You don't need to buy credits to use free models"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "varies",
+    "note": "Depends on the provider behind each model. There is a setting for free models.",
+    "source": "data",
+    "quote": "you can set whether you would like to allow routing to providers that may train on your data"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "pricing",
+    "quote": "Free models are capped at 20 requests per minute and 50 per day, rising to 1,000 per day once your account has bought at least $10 of credits"
+  },
+  "agent": {
+    "env": [
+      "OPENROUTER_API_KEY"
+    ],
+    "docs": "https://openrouter.ai/docs/quickstart",
+    "example": "curl https://openrouter.ai/api/v1/chat/completions \\\n  -H \"Authorization: Bearer $OPENROUTER_API_KEY\" -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"openrouter/free\",\"messages\":[{\"role\":\"user\",\"content\":\"Hello\"}]}'"
+  },
+  "sources": {
+    "pricing": {
+      "title": "OpenRouter pricing",
+      "url": "https://openrouter.ai/pricing"
+    },
+    "free": {
+      "title": "Free model variants",
+      "url": "https://openrouter.ai/docs/guides/routing/model-variants/free"
+    },
+    "data": {
+      "title": "Provider logging",
+      "url": "https://openrouter.ai/docs/guides/privacy/provider-logging"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

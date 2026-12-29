@@ -1,0 +1,61 @@
+{
+  "id": "google-colab",
+  "name": "Google Colab",
+  "provider": "Google",
+  "summary": "Free hosted notebooks, with some access to GPUs and TPUs. Limits change and are not published.",
+  "categories": [
+    "gpu"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    "Not for file hosting, media serving, or running a web UI without the notebook.",
+    "GPUs are heavily restricted on the free version."
+  ],
+  "keywords": [
+    "jupyter",
+    "notebook",
+    "python",
+    "machine learning",
+    "t4"
+  ],
+  "signupUrl": "https://colab.research.google.com/",
+  "limits": [
+    {
+      "metric": "Runtime length, GPU type and total usage",
+      "note": "They vary with demand.",
+      "unpublished": true,
+      "source": "faq",
+      "quote": "Colab does not publish these limits"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "Runtimes can end without warning.",
+    "source": "faq",
+    "quote": "may be terminated at any time without warning"
+  },
+  "agent": {
+    "env": [],
+    "docs": "https://research.google.com/colaboratory/faq.html"
+  },
+  "sources": {
+    "faq": {
+      "title": "Colab FAQ",
+      "url": "https://research.google.com/colaboratory/faq.html"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

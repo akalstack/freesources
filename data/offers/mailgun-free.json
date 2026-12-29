@@ -1,0 +1,70 @@
+{
+  "id": "mailgun-free",
+  "name": "Mailgun Free",
+  "provider": "Sinch Mailgun",
+  "summary": "Email API and SMTP relay.",
+  "categories": [
+    "email"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "smtp",
+    "transactional email"
+  ],
+  "signupUrl": "https://signup.mailgun.com/new/signup",
+  "limits": [
+    {
+      "metric": "Emails",
+      "amount": 100,
+      "unit": "emails",
+      "period": "day",
+      "source": "pricing",
+      "quote": "100 emails per day"
+    },
+    {
+      "metric": "Sending domains",
+      "amount": 1,
+      "unit": "domain",
+      "period": "total",
+      "source": "pricing",
+      "quote": "1 custom sending domain"
+    },
+    {
+      "metric": "Log retention",
+      "amount": 1,
+      "unit": "day",
+      "period": "total",
+      "source": "pricing",
+      "quote": "1 day log retention"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "MAILGUN_API_KEY"
+    ],
+    "docs": "https://documentation.mailgun.com/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Mailgun pricing",
+      "url": "https://www.mailgun.com/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

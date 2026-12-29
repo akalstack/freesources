@@ -1,0 +1,122 @@
+{
+  "id": "cloudflare-workers",
+  "name": "Cloudflare Workers",
+  "provider": "Cloudflare",
+  "summary": "Run JavaScript, TypeScript, Python or WebAssembly close to users, and serve static files.",
+  "categories": [
+    "compute",
+    "hosting"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "serverless",
+    "edge",
+    "functions",
+    "cron",
+    "static site"
+  ],
+  "signupUrl": "https://dash.cloudflare.com/sign-up",
+  "limits": [
+    {
+      "metric": "Requests",
+      "scope": "account",
+      "resets": "Midnight UTC",
+      "amount": 100000,
+      "unit": "requests",
+      "period": "day",
+      "source": "limits",
+      "quote": "Requests 100,000/day No limit"
+    },
+    {
+      "metric": "CPU time",
+      "scope": "request",
+      "note": "Waiting on the network does not count",
+      "amount": 10,
+      "unit": "ms",
+      "period": "total",
+      "source": "limits",
+      "quote": "CPU time per HTTP request 10 ms"
+    },
+    {
+      "metric": "Static file requests",
+      "amount": "unlimited",
+      "unit": "requests",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Requests to static assets are free and unlimited"
+    },
+    {
+      "metric": "Memory",
+      "scope": "isolate",
+      "amount": 128,
+      "unit": "MB",
+      "period": "total",
+      "source": "limits",
+      "quote": "Memory 128 MB 128 MB"
+    },
+    {
+      "metric": "Workers",
+      "scope": "account",
+      "amount": 100,
+      "unit": "Workers",
+      "period": "total",
+      "source": "limits",
+      "quote": "Number of Workers 100 500"
+    },
+    {
+      "metric": "Subrequests",
+      "scope": "request",
+      "amount": 50,
+      "unit": "subrequests",
+      "period": "total",
+      "source": "limits",
+      "quote": "Subrequests 50/request"
+    },
+    {
+      "metric": "Cron triggers",
+      "scope": "account",
+      "amount": 5,
+      "unit": "triggers",
+      "period": "total",
+      "source": "limits",
+      "quote": "per account 5 1,000"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "note": "For the daily request limit.",
+    "source": "limits",
+    "quote": "When a Worker exceeds this limit, Cloudflare returns Error 1027"
+  },
+  "agent": {
+    "env": [
+      "CLOUDFLARE_API_TOKEN"
+    ],
+    "docs": "https://developers.cloudflare.com/workers/",
+    "example": "npx wrangler deploy"
+  },
+  "sources": {
+    "limits": {
+      "title": "Workers limits",
+      "url": "https://developers.cloudflare.com/workers/platform/limits/"
+    },
+    "pricing": {
+      "title": "Workers pricing",
+      "url": "https://developers.cloudflare.com/workers/platform/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

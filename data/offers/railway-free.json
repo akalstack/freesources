@@ -1,0 +1,100 @@
+{
+  "id": "railway-free",
+  "name": "Railway Free",
+  "provider": "Railway",
+  "summary": "$5 of usage a month for small apps and databases that can sleep when idle.",
+  "categories": [
+    "hosting",
+    "compute",
+    "database"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "New accounts also get a one-time $5 trial for 30 days with higher limits.",
+      "source": "plan",
+      "quote": "New accounts start with a 30-day trial that has higher limits and a one-time $5 grant"
+    },
+    {
+      "text": "Services sleep after 5 to 10 minutes without outbound traffic.",
+      "source": "plan",
+      "quote": "A service sleeps after 5 to 10 minutes without outbound traffic"
+    }
+  ],
+  "keywords": [
+    "docker",
+    "postgres",
+    "redis",
+    "backend"
+  ],
+  "signupUrl": "https://railway.com/",
+  "limits": [
+    {
+      "metric": "Usage",
+      "resets": "Each billing cycle, no rollover",
+      "amount": 5,
+      "unit": "USD",
+      "period": "month",
+      "source": "plan",
+      "quote": "includes $5 of resource usage each month"
+    },
+    {
+      "metric": "Services",
+      "amount": 3,
+      "unit": "services",
+      "period": "total",
+      "source": "plan",
+      "quote": "1 project with up to 3 services, each up to 1 vCPU and 0.5 GB RAM"
+    },
+    {
+      "metric": "Memory",
+      "scope": "service",
+      "amount": 0.5,
+      "unit": "GB",
+      "period": "total",
+      "source": "plan",
+      "quote": "1 project with up to 3 services, each up to 1 vCPU and 0.5 GB RAM"
+    },
+    {
+      "metric": "Volume",
+      "amount": 0.5,
+      "unit": "GB",
+      "period": "total",
+      "source": "plan",
+      "quote": "1 volume (0.5 GB) and 1 bucket (10 GB)"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "plan",
+    "quote": "There is no subscription fee and no credit card"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "stops",
+    "source": "plan",
+    "quote": "When the $5 runs out, your services stop until the next billing cycle or until you upgrade"
+  },
+  "agent": {
+    "env": [
+      "RAILWAY_TOKEN"
+    ],
+    "docs": "https://docs.railway.com/"
+  },
+  "sources": {
+    "plan": {
+      "title": "Railway free plan",
+      "url": "https://docs.railway.com/pricing/free-plan"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

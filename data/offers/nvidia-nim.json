@@ -1,0 +1,61 @@
+{
+  "id": "nvidia-nim",
+  "name": "NVIDIA NIM API",
+  "provider": "NVIDIA",
+  "summary": "Free prototyping access to models hosted by NVIDIA, through the free NVIDIA Developer Program.",
+  "categories": [
+    "ai-text",
+    "ai-image",
+    "embeddings"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "llm",
+    "nemotron",
+    "llama",
+    "gpu"
+  ],
+  "signupUrl": "https://build.nvidia.com/",
+  "limits": [
+    {
+      "metric": "Requests",
+      "note": "The FAQ gives no rate limit",
+      "unpublished": true,
+      "seeUrl": "https://build.nvidia.com/",
+      "source": "faq",
+      "quote": "have free access to NIM API endpoints for prototyping"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "not-allowed",
+    "note": "No production use.",
+    "source": "faq",
+    "quote": "is for prototyping, research, development and testing purposes only"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "NVIDIA_API_KEY"
+    ],
+    "docs": "https://docs.api.nvidia.com/"
+  },
+  "sources": {
+    "faq": {
+      "title": "NVIDIA NIM FAQ",
+      "url": "https://docs.api.nvidia.com/nim/docs/product"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

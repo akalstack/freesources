@@ -1,0 +1,101 @@
+{
+  "id": "cohere-trial-key",
+  "name": "Cohere trial key",
+  "provider": "Cohere",
+  "summary": "Free key for chat, embeddings, reranking and transcription. For testing only.",
+  "categories": [
+    "ai-text",
+    "embeddings",
+    "speech-to-text"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "rerank",
+    "rag",
+    "llm",
+    "command"
+  ],
+  "signupUrl": "https://dashboard.cohere.com/api-keys",
+  "limits": [
+    {
+      "metric": "API calls, all endpoints",
+      "scope": "key",
+      "amount": 1000,
+      "unit": "calls",
+      "period": "month",
+      "source": "limits",
+      "quote": "are limited to 1,000 API calls a month"
+    },
+    {
+      "metric": "Chat requests",
+      "scope": "model",
+      "amount": 20,
+      "unit": "requests",
+      "period": "minute",
+      "source": "limits",
+      "quote": "Command A+ 20 req / min"
+    },
+    {
+      "metric": "Rerank requests",
+      "applies": "Rerank",
+      "amount": 10,
+      "unit": "requests",
+      "period": "minute",
+      "source": "limits",
+      "quote": "10 req / min 1,000 req / min"
+    },
+    {
+      "metric": "Embed inputs",
+      "applies": "Embed",
+      "amount": 2000,
+      "unit": "inputs",
+      "period": "minute",
+      "source": "limits",
+      "quote": "2,000 inputs / min 2,000 inputs / min"
+    },
+    {
+      "metric": "Transcription requests",
+      "applies": "Audio Transcriptions",
+      "amount": 20,
+      "unit": "requests",
+      "period": "minute",
+      "source": "limits",
+      "quote": "20 req / min, 1,000 req / month"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "not-allowed",
+    "source": "pricing",
+    "quote": "trial keys are rate limited and are not permitted to be used for production or commercial purposes"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "CO_API_KEY"
+    ],
+    "docs": "https://docs.cohere.com/docs/the-cohere-platform"
+  },
+  "sources": {
+    "limits": {
+      "title": "Cohere rate limits",
+      "url": "https://docs.cohere.com/docs/rate-limits"
+    },
+    "pricing": {
+      "title": "Cohere pricing",
+      "url": "https://cohere.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

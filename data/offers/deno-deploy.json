@@ -1,0 +1,77 @@
+{
+  "id": "deno-deploy",
+  "name": "Deno Deploy Free",
+  "provider": "Deno",
+  "summary": "Run JavaScript and TypeScript apps. Closing in April 2027.",
+  "categories": [
+    "hosting",
+    "compute"
+  ],
+  "kind": "always-free",
+  "notice": {
+    "text": "Deno Deploy shuts down in April 2027. Do not start something new here.",
+    "source": "pricing",
+    "quote": "Deno Deploy will be sunset in April 2027"
+  },
+  "keywords": [
+    "serverless",
+    "typescript",
+    "edge"
+  ],
+  "signupUrl": "https://console.deno.com/",
+  "limits": [
+    {
+      "metric": "Requests",
+      "amount": 1000000,
+      "unit": "requests",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Allowed inbound HTTP requests to your deployments per month 1M"
+    },
+    {
+      "metric": "Egress",
+      "amount": 20,
+      "unit": "GiB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Inbound request data does not count against this number. 20GiB"
+    },
+    {
+      "metric": "Active CPU",
+      "amount": 10,
+      "unit": "hours",
+      "period": "month",
+      "source": "pricing",
+      "quote": "10 hr 50 hr"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "DENO_DEPLOY_TOKEN"
+    ],
+    "docs": "https://docs.deno.com/deploy/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Deno Deploy pricing",
+      "url": "https://deno.com/deploy/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

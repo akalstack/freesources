@@ -1,0 +1,109 @@
+{
+  "id": "supabase-free",
+  "name": "Supabase Free",
+  "provider": "Supabase",
+  "summary": "Postgres with sign-in, file storage, realtime and edge functions.",
+  "categories": [
+    "database",
+    "auth",
+    "storage"
+  ],
+  "kind": "always-free",
+  "caveats": [
+    {
+      "text": "Free projects pause after 1 week without activity.",
+      "source": "pricing",
+      "quote": "Free projects are paused after 1 week of inactivity"
+    }
+  ],
+  "keywords": [
+    "postgres",
+    "backend",
+    "auth",
+    "realtime"
+  ],
+  "signupUrl": "https://supabase.com/dashboard/sign-up",
+  "limits": [
+    {
+      "metric": "Database size",
+      "scope": "project",
+      "amount": 500,
+      "unit": "MB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "500 MB database size per project included"
+    },
+    {
+      "metric": "Active projects",
+      "amount": 2,
+      "unit": "projects",
+      "period": "total",
+      "source": "pricing",
+      "quote": "Limit of 2 active projects"
+    },
+    {
+      "metric": "Monthly active users",
+      "amount": 50000,
+      "unit": "users",
+      "period": "month",
+      "source": "pricing",
+      "quote": "50,000 monthly active users"
+    },
+    {
+      "metric": "Egress",
+      "scope": "organization",
+      "amount": 5,
+      "unit": "GB",
+      "period": "month",
+      "source": "pricing",
+      "quote": "5 GB egress"
+    },
+    {
+      "metric": "File storage",
+      "scope": "organization",
+      "amount": 1,
+      "unit": "GB",
+      "period": "total",
+      "source": "pricing",
+      "quote": "1 GB file storage"
+    },
+    {
+      "metric": "API requests",
+      "amount": "unlimited",
+      "unit": "requests",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Unlimited API requests"
+    }
+  ],
+  "card": {
+    "value": "unknown"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "SUPABASE_URL",
+      "SUPABASE_ANON_KEY"
+    ],
+    "docs": "https://supabase.com/docs"
+  },
+  "sources": {
+    "pricing": {
+      "title": "Supabase pricing",
+      "url": "https://supabase.com/pricing"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "github-models",
+    "name": "GitHub Models",
+    "provider": "GitHub",
+    "text": "Retired on 30 July 2026. The playground and API are gone for everyone.",
+    "keywords": [
+      "llm",
+      "inference"
+    ],
+    "instead": [
+      "openrouter-free-models",
+      "groq",
+      "gemini-api-text"
+    ],
+    "title": "GitHub Models",
+    "url": "https://docs.github.com/en/github-models",
+    "quote": "As of July 30, 2026, GitHub Models has been fully retired",
+    "checkedAt": "2026-12-29"
+  },
+  {
+    "id": "mistral-api",
+    "name": "Mistral API free tier",
+    "provider": "Mistral AI",
+    "text": "Free mode now covers only Vibe. API use needs a paid plan or prepaid credits.",
+    "keywords": [
+      "llm",
+      "experiment plan"
+    ],
+    "instead": [
+      "groq",
+      "openrouter-free-models",
+      "mistral-free-mode"
+    ],
+    "title": "Mistral subscriptions",
+    "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions",
+    "quote": "Free mode includes only Vibe usage",
+    "checkedAt": "2026-12-29"
+  },
+  {
+    "id": "hugging-face-inference-credits",
+    "name": "Hugging Face Inference Providers free credits",
+    "provider": "Hugging Face",
+    "text": "Free accounts no longer get monthly credits. PRO accounts get $2.",
+    "keywords": [
+      "llm",
+      "inference api"
+    ],
+    "instead": [
+      "hugging-face-pro-credits",
+      "cloudflare-workers-ai"
+    ],
+    "title": "Inference Providers pricing",
+    "url": "https://huggingface.co/docs/inference-providers/pricing",
+    "quote": "Free Users None",
+    "checkedAt": "2026-12-29"
+  },
+  {
+    "id": "cerebras-free-tier",
+    "name": "Cerebras free tier",
+    "provider": "Cerebras",
+    "text": "No permanent free tier. New accounts get a $5 trial after adding a payment method.",
+    "keywords": [
+      "llm",
+      "fast inference"
+    ],
+    "instead": [
+      "cerebras-free-trial",
+      "groq"
+    ],
+    "title": "Cerebras rate limits",
+    "url": "https://inference-docs.cerebras.ai/support/rate-limits",
+    "quote": "doesn't currently offer a no-cost tier that renews automatically",
+    "checkedAt": "2026-12-29"
+  },
+  {
+    "id": "gemini-api-image",
+    "name": "Gemini API image generation (Nano Banana)",
+    "provider": "Google",
+    "text": "Not on the free tier. The rate limit table says \"Not supported\" for free projects.",
+    "keywords": [
+      "image generation",
+      "nano banana",
+      "picture"
+    ],
+    "instead": [
+      "cloudflare-workers-ai",
+      "hugging-face-zerogpu"
+    ],
+    "title": "Gemini API rate limits",
+    "url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+    "quote": "Free Not supported Not supported Not supported Tier 1 100 500,000 1,000",
+    "checkedAt": "2026-12-29"
+  },
+  {
+    "id": "gemini-api-music",
+    "name": "Gemini API music generation (Lyria)",
+    "provider": "Google",
+    "text": "Not on the free tier. The rate limit table says \"Not supported\" for free projects.",
+    "keywords": [
+      "music",
+      "lyria",
+      "song"
+    ],
+    "instead": [
+      "elevenlabs-free"
+    ],
+    "title": "Gemini API rate limits",
+    "url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+    "quote": "Free Not supported Not supported Not supported Tier 1 150 4,000,000 500",
+    "checkedAt": "2026-12-29"
+  }
+]

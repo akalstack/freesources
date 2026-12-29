@@ -1,0 +1,33 @@
+name: Site
+# Off until the repository variable DEPLOY_SITE is set to true.
+# Needs two secrets: CLOUDFLARE_ACCOUNT_ID, and CLOUDFLARE_API_TOKEN from the "Edit Cloudflare Workers" template.
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Pages show when a check is out of date, so rebuild them once a day.
+    - cron: '41 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: site
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: vars.DEPLOY_SITE == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run validate
+      - run: npm run site
+      - run: npx --yes wrangler@4.177.0 deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

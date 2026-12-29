@@ -1,0 +1,74 @@
+{
+  "id": "circleci-free",
+  "name": "CircleCI Free",
+  "provider": "CircleCI",
+  "summary": "CI/CD on Linux, Windows, Arm and macOS.",
+  "categories": [
+    "ci"
+  ],
+  "kind": "always-free",
+  "keywords": [
+    "build",
+    "pipelines",
+    "macos"
+  ],
+  "signupUrl": "https://circleci.com/signup/",
+  "limits": [
+    {
+      "metric": "Credits",
+      "note": "Up to 6,000 minutes on a small Docker machine",
+      "amount": 30000,
+      "unit": "credits",
+      "period": "month",
+      "source": "pricing",
+      "quote": "30,000 free credits/month"
+    },
+    {
+      "metric": "Active users",
+      "amount": 5,
+      "unit": "users",
+      "period": "month",
+      "source": "pricing",
+      "quote": "Up to 5 active users/month"
+    },
+    {
+      "metric": "Jobs at once",
+      "amount": 30,
+      "unit": "jobs",
+      "period": "total",
+      "source": "pricing",
+      "quote": "30x concurrency"
+    }
+  ],
+  "card": {
+    "value": "not-required",
+    "source": "pricing",
+    "quote": "No credit card required"
+  },
+  "phone": {
+    "value": "unknown"
+  },
+  "region": null,
+  "commercialUse": {
+    "value": "unknown"
+  },
+  "trainsOnData": {
+    "value": "unknown"
+  },
+  "atLimit": {
+    "value": "unknown"
+  },
+  "agent": {
+    "env": [
+      "CIRCLE_TOKEN"
+    ],
+    "docs": "https://circleci.com/docs/"
+  },
+  "sources": {
+    "pricing": {
+      "title": "CircleCI pricing",
+      "url": "https://circleci.com/pricing/"
+    }
+  },
+  "checkedAt": "2026-12-29"
+}
