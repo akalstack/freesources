@@ -22,8 +22,6 @@ Each offer also says whether you need a credit or debit card, whether commercial
 
 No account and no key. Needs Node 20 or later. Use the skill or the MCP server, not both.
 
-> The npm package and the GitHub repository are not published yet, so these commands do not work today. Until then, use the files in this folder: `node dist/freesources-mcp.mjs` is the MCP server, and `skills/freesources` is the skill.
-
 **Skill**
 
 ```sh
