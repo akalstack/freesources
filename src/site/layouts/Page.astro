@@ -1,0 +1,58 @@
+---
+import '../styles/global.css';
+import font from '@fontsource-variable/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-wght-normal.woff2?url';
+import nojs from '../styles/nojs.css?url';
+import { PROJECT, REPO_URL } from '../../core/config.ts';
+import { Mark } from '../components/icons.tsx';
+import { Time } from '../components/offer-row.tsx';
+import { day, site, SITE } from '../lib/site.ts';
+
+interface Props { path: string; title: string; description: string; index?: boolean }
+const { path, title, description, index = true } = Astro.props;
+const url = `${SITE}/${path}`;
+const nav = [['', 'Offers'], ['agents/', 'Agents'], ['checks/', 'Checks']] as const;
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content={description}>
+{index ? <link rel="canonical" href={url}> : <meta name="robots" content="noindex">}
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbfdfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1412" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content={PROJECT.displayName}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={url}>
+<meta property="og:image" content={`${SITE}/og.png`}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content={`${PROJECT.displayName}: ${PROJECT.tagline}`}>
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href={font} as="font" type="font/woff2" crossorigin>
+<noscript><link rel="stylesheet" href={nojs}></noscript>
+</head>
+<body class="flex min-h-dvh flex-col">
+<a class="absolute -top-20 left-4 z-20 rounded-md bg-foreground px-4 py-3 text-background focus:top-4" href="#main">Skip to content</a>
+<header class="border-b pt-[env(safe-area-inset-top,0px)]">
+  <nav class="page flex min-h-15 items-center justify-between gap-2" aria-label="Main">
+    <a class="flex min-h-11 items-center gap-2 text-lg font-bold tracking-tight max-[23rem]:text-base" href="/"><Mark className="size-6.5" />{PROJECT.displayName}</a>
+    <div class="-mr-2 flex sm:gap-3">{nav.map(([to, label]) => <a href={`/${to}`} aria-current={to === path ? 'page' : undefined} class="flex min-h-11 items-center px-2 text-base text-muted-foreground decoration-level decoration-3 underline-offset-[.45em] hover:text-foreground aria-[current]:font-semibold aria-[current]:text-foreground aria-[current]:underline sm:px-2.5">{label}</a>)}</div>
+  </nav>
+</header>
+<main id="main" class="page grid grid-cols-[minmax(0,1fr)] gap-8 pt-7 pb-18 md:pt-10"><slot /></main>
+<footer class="mt-auto border-t bg-muted pt-7 pb-[calc(1.5rem+env(safe-area-inset-bottom,0px))] text-sm text-muted-foreground">
+  <div class="page grid gap-3">
+    <p class="max-w-[80ch]">Limits were read from official pages, last on <Time iso={site.updated}>{day(site.updated)}</Time>. Providers change them without notice, so open the source before you depend on one. {PROJECT.displayName} is not connected to any provider listed.</p>
+    <p class="flex flex-wrap gap-x-6"><a class="link-row" href="/data/offers.json">Data as JSON</a> <a class="link-row" href="/llms.txt">llms.txt</a> <a class="link-row" href={REPO_URL}>GitHub</a> <a class="link-row" href={`${REPO_URL}/issues/new`}>Suggest an offer</a> <a class="link-row" href="https://akalstack.com">Made by Akalstack</a></p>
+  </div>
+</footer>
+<script>import '../scripts/stale.ts';</script>
+</body>
+</html>

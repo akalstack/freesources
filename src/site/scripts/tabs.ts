@@ -1,9 +1,11 @@
+/** Moves between the tabs that shadcn drew at build time: click, arrow keys, Home and End. */
 for (const group of document.querySelectorAll<HTMLElement>('[data-tabs]')) {
   const tabs = [...group.querySelectorAll<HTMLButtonElement>('[role=tab]')];
   const select = (tab: HTMLButtonElement, focus = false) => {
     for (const t of tabs) {
       const on = t === tab;
       t.setAttribute('aria-selected', String(on));
+      t.toggleAttribute('data-active', on);
       t.tabIndex = on ? 0 : -1;
       document.getElementById(t.getAttribute('aria-controls')!)!.hidden = !on;
     }
@@ -21,16 +23,4 @@ for (const group of document.querySelectorAll<HTMLElement>('[data-tabs]')) {
   select(tabs[0]!);
 }
 
-for (const button of document.querySelectorAll<HTMLButtonElement>('button[data-copy]')) {
-  const label = button.textContent;
-  button.addEventListener('click', async () => {
-    const text = document.getElementById(button.dataset.copy!)!.textContent ?? '';
-    try {
-      await navigator.clipboard.writeText(text);
-      button.textContent = 'Copied';
-    } catch {
-      button.textContent = 'Select and copy';
-    }
-    setTimeout(() => (button.textContent = label), 1600);
-  });
-}
+export {};

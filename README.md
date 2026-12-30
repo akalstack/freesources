@@ -70,6 +70,7 @@ The server downloads the latest data from the website and keeps it for 6 hours. 
 npm ci
 npm run check          # data, types, tests, bundles and website
 npm run site:preview   # http://localhost:4173, after npm run site
+npm run site:dev       # the website with live reload, while you edit src/site
 npm run limits         # look for every limit on its official page
 ```
 

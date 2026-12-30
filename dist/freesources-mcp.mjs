@@ -973,7 +973,7 @@ function nanoidOfLength(length) {
   return new RegExp(`^[a-zA-Z0-9_-]{${length}}$`);
 }
 var duration = /^P(?:(\d+W)|(?!.*W)(?=\d|T\d)(\d+Y)?(\d+M)?(\d+D)?(T(?=\d)(\d+H)?(\d+M)?(\d+([.,]\d+)?S)?)?)$/;
-var guid = /^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$/, uuid = (version2) => version2 ? new RegExp(`^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-${version2}[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12})$`) : /^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/;
+var guid = /^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$/, uuid = (version3) => version3 ? new RegExp(`^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-${version3}[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12})$`) : /^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/;
 var email = /^(?:[A-Za-z0-9_'+\-]+\.)*[A-Za-z0-9_'+\-]*[A-Za-z0-9_+-]@(?:[A-Za-z0-9][A-Za-z0-9\-]*\.)+[A-Za-z]{2,}$/;
 var _emoji = "^(?=[\\s\\S]*[\\p{Extended_Pictographic}\\p{Regional_Indicator}\\u20E3])[\\p{Extended_Pictographic}\\p{Emoji_Component}]+$";
 function emoji() {
@@ -6195,8 +6195,8 @@ function isSpanContext(spanContext) {
 
 // node_modules/@opentelemetry/api/build/esm/trace/ProxyTracer.js
 var NOOP_TRACER = new NoopTracer(), ProxyTracer = class {
-  constructor(provider, name, version2, options) {
-    this._provider = provider, this.name = name, this.version = version2, this.options = options;
+  constructor(provider, name, version3, options) {
+    this._provider = provider, this.name = name, this.version = version3, this.options = options;
   }
   startSpan(name, options, context2) {
     return this._getTracer().startSpan(name, options, context2);
@@ -6229,9 +6229,9 @@ var NOOP_TRACER_PROVIDER = new NoopTracerProvider(), ProxyTracerProvider = class
   /**
    * Get a {@link ProxyTracer}
    */
-  getTracer(name, version2, options) {
+  getTracer(name, version3, options) {
     var _a3;
-    return (_a3 = this.getDelegateTracer(name, version2, options)) !== null && _a3 !== void 0 ? _a3 : new ProxyTracer(this, name, version2, options);
+    return (_a3 = this.getDelegateTracer(name, version3, options)) !== null && _a3 !== void 0 ? _a3 : new ProxyTracer(this, name, version3, options);
   }
   getDelegate() {
     var _a3;
@@ -6243,9 +6243,9 @@ var NOOP_TRACER_PROVIDER = new NoopTracerProvider(), ProxyTracerProvider = class
   setDelegate(delegate) {
     this._delegate = delegate;
   }
-  getDelegateTracer(name, version2, options) {
+  getDelegateTracer(name, version3, options) {
     var _a3;
-    return (_a3 = this._delegate) === null || _a3 === void 0 ? void 0 : _a3.getTracer(name, version2, options);
+    return (_a3 = this._delegate) === null || _a3 === void 0 ? void 0 : _a3.getTracer(name, version3, options);
   }
 };
 
@@ -6296,8 +6296,8 @@ var API_NAME3 = "metrics", MetricsAPI = class _MetricsAPI {
   /**
    * Returns a meter from the global meter provider.
    */
-  getMeter(name, version2, options) {
-    return this.getMeterProvider().getMeter(name, version2, options);
+  getMeter(name, version3, options) {
+    return this.getMeterProvider().getMeter(name, version3, options);
   }
   /** Remove the global meter provider */
   disable() {
@@ -6421,8 +6421,8 @@ var API_NAME5 = "trace", TraceAPI = class _TraceAPI {
   /**
    * Returns a tracer from the global tracer provider.
    */
-  getTracer(name, version2) {
-    return this.getTracerProvider().getTracer(name, version2);
+  getTracer(name, version3) {
+    return this.getTracerProvider().getTracer(name, version3);
   }
   /** Remove the global tracer provider */
   disable() {
@@ -6586,14 +6586,14 @@ function missingClientCapabilities(required2, declared) {
   return Object.keys(missing).length > 0 ? missing : void 0;
 }
 var FIRST_MODERN_PROTOCOL_VERSION = "2026-07-28", SUPPORTED_MODERN_PROTOCOL_VERSIONS = [FIRST_MODERN_PROTOCOL_VERSION];
-function isModernProtocolVersion(version2) {
-  return version2 >= FIRST_MODERN_PROTOCOL_VERSION;
+function isModernProtocolVersion(version3) {
+  return version3 >= FIRST_MODERN_PROTOCOL_VERSION;
 }
 function legacyProtocolVersions(versions) {
-  return versions.filter((version2) => !isModernProtocolVersion(version2));
+  return versions.filter((version3) => !isModernProtocolVersion(version3));
 }
 function modernProtocolVersions(versions) {
-  return versions.filter((version2) => isModernProtocolVersion(version2));
+  return versions.filter((version3) => isModernProtocolVersion(version3));
 }
 var MAX_ISSUES2 = 10;
 function limitIssues2(schema) {
@@ -8814,8 +8814,8 @@ function getWireResultSchemas() {
   }, wireResultSchemasMemo;
 }
 var MODERN_WIRE_REVISION = "2026-07-28";
-function codecForVersion(version2) {
-  return version2 !== void 0 && isModernProtocolVersion(version2) ? rev2026Codec : rev2025Codec;
+function codecForVersion(version3) {
+  return version3 !== void 0 && isModernProtocolVersion(version3) ? rev2026Codec : rev2025Codec;
 }
 function classifiedWireEra(classification) {
   return classification.revision !== void 0 ? codecForVersion(classification.revision).era : classification.era === "modern" ? rev2026Codec.era : rev2025Codec.era;
@@ -9323,8 +9323,8 @@ function withRequestStateValue(ctx, value) {
   };
 }
 var writeNegotiatedProtocolVersion;
-function setNegotiatedProtocolVersion(instance, version2) {
-  writeNegotiatedProtocolVersion(instance, version2);
+function setNegotiatedProtocolVersion(instance, version3) {
+  writeNegotiatedProtocolVersion(instance, version3);
 }
 var writeInstrumentation;
 function setProtocolInstrumentation(instance, instrumentation) {
@@ -9356,8 +9356,8 @@ var Protocol = class {
   */
   _negotiatedProtocolVersion;
   static {
-    writeNegotiatedProtocolVersion = (instance, version2) => {
-      instance._negotiatedProtocolVersion = version2;
+    writeNegotiatedProtocolVersion = (instance, version3) => {
+      instance._negotiatedProtocolVersion = version3;
     }, writeInstrumentation = (instance, instrumentation) => {
       instance._instrumentation = instrumentation;
     };
@@ -16898,7 +16898,7 @@ var Server = class extends Protocol {
     writeClientIdentity = (server, identity) => {
       identity.clientCapabilities !== void 0 && (server._clientCapabilities = identity.clientCapabilities), identity.clientInfo !== void 0 && (server._clientVersion = identity.clientInfo);
     }, installDiscoverHandler = (server, servedModernVersions) => {
-      let missing = servedModernVersions.filter((version2) => !server._supportedProtocolVersions.includes(version2));
+      let missing = servedModernVersions.filter((version3) => !server._supportedProtocolVersions.includes(version3));
       missing.length > 0 && (server._supportedProtocolVersions = [...server._supportedProtocolVersions, ...missing]), server.setRequestHandler("server/discover", () => server._ondiscover());
     }, readServerIdentity = (server) => server._serverInfo;
   }
@@ -17602,8 +17602,8 @@ var McpServer = class {
         return this.server.projectCallToolResult(completed, tool.outputSchemaJson);
       } catch (error2) {
         if (error2 instanceof ProtocolError && error2.code === ProtocolErrorCode.UrlElicitationRequired) throw error2;
-        let version2 = this.server.getNegotiatedProtocolVersion();
-        if (error2 instanceof ProtocolError && error2.code === ProtocolErrorCode.MissingRequiredClientCapability && version2 !== void 0 && isModernProtocolVersion(version2)) throw error2;
+        let version3 = this.server.getNegotiatedProtocolVersion();
+        if (error2 instanceof ProtocolError && error2.code === ProtocolErrorCode.MissingRequiredClientCapability && version3 !== void 0 && isModernProtocolVersion(version3)) throw error2;
         return this.createToolError(error2 instanceof Error ? error2.message : String(error2));
       }
     }), this._toolHandlersInitialized = !0);
@@ -18250,8 +18250,8 @@ var swallowsErrorsAfterClose = /* @__PURE__ */ Symbol("swallowsErrorsAfterClose"
     if (!this._closed && this._outboundIntercept?.(message) !== "handled")
       return this._wire.send(message, options);
   }
-  setProtocolVersion = (version2) => {
-    this._wire.setProtocolVersion?.(version2);
+  setProtocolVersion = (version3) => {
+    this._wire.setProtocolVersion?.(version3);
   };
   /** Forwards one inbound message to the connected instance. */
   deliver(message, extra) {
@@ -18567,72 +18567,7 @@ function toError(value) {
 }
 
 // package.json
-var package_default = {
-  name: "@akalstack/freesources",
-  version: "0.1.0",
-  description: "Free tiers and free credits for people and AI agents, with exact limits and official sources. Website, MCP server and agent skill.",
-  license: "MIT",
-  author: "Akalstack",
-  homepage: "https://freesources.akalstack.com",
-  repository: {
-    type: "git",
-    url: "git+https://github.com/akalstack/freesources.git"
-  },
-  bugs: {
-    url: "https://github.com/akalstack/freesources/issues"
-  },
-  type: "module",
-  engines: {
-    node: ">=20"
-  },
-  bin: {
-    freesources: "dist/freesources-mcp.mjs"
-  },
-  files: [
-    "dist",
-    "skills"
-  ],
-  publishConfig: {
-    access: "public"
-  },
-  keywords: [
-    "mcp",
-    "mcp-server",
-    "agent-skill",
-    "claude-code",
-    "cursor",
-    "free-tier",
-    "free-credits",
-    "limits",
-    "quotas"
-  ],
-  scripts: {
-    validate: "tsx src/checker/validate.ts",
-    limits: "tsx src/checker/main.ts",
-    bundle: "tsx scripts/build.ts",
-    site: "tsx src/site/build.ts",
-    icons: "tsx scripts/icons.ts",
-    "site:preview": "tsx scripts/preview.ts",
-    mcp: "tsx src/mcp/server.ts",
-    cli: "tsx src/cli/main.ts",
-    test: "vitest run",
-    typecheck: "tsc --noEmit",
-    check: "npm run validate && npm run typecheck && npm test && npm run bundle && npm run site",
-    prepublishOnly: "npm run check"
-  },
-  devDependencies: {
-    "@fontsource-variable/atkinson-hyperlegible-next": "^6.0.0",
-    "@modelcontextprotocol/client": "^2.6.0",
-    "@modelcontextprotocol/server": "^2.6.0",
-    "@types/node": "^26.6.12",
-    esbuild: "^0.28.2",
-    sharp: "^0.35.6",
-    tsx: "^4.23.18",
-    typescript: "^7.1.2",
-    vitest: "^5.1.2",
-    zod: "^4.6.7"
-  }
-};
+var version2 = "0.1.0";
 
 // freesources.config.json
 var freesources_config_default = {
@@ -19004,7 +18939,7 @@ var INSTRUCTIONS = `Free tiers and free credits of real services, with exact lim
 2. Give the limit, its source URL and the checked date. Repeat any stale warning. Never invent a missing number.
 3. Say when a card is required.`, service = new Service(), annotations = { readOnlyHint: !0, openWorldHint: !0 }, answer = async (work) => ({ content: [{ type: "text", text: JSON.stringify(await work) }] });
 function createServer() {
-  let server = new McpServer({ name: PROJECT.name, title: PROJECT.displayName, version: package_default.version }, { instructions: INSTRUCTIONS });
+  let server = new McpServer({ name: PROJECT.name, title: PROJECT.displayName, version: version2 }, { instructions: INSTRUCTIONS });
   return server.registerTool("find_free_offer", {
     title: "Find a free offer by need",
     description: 'Find free tiers and free credits for a need, such as "free text to speech API, no card" or "Postgres for a side project". Covers AI models and APIs, hosting, databases, storage, email, CI, monitoring, sign-in and clouds. Call before recommending a free plan from memory.',

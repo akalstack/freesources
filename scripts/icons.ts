@@ -25,7 +25,7 @@ const SOURCES: [provider: string, site: string, direct?: string][] = [
   ['Supabase', 'https://supabase.com/'], ['Tavily', 'https://www.tavily.com/'], ['Tigris Data', 'https://www.tigrisdata.com/', 'https://github.com/tigrisdata.png?size=128'], ['Turso', 'https://turso.tech/', 'https://github.com/tursodatabase.png?size=128'],
   ['Upstash', 'https://upstash.com/'], ['Vercel', 'https://vercel.com/'], ['WorkOS', 'https://workos.com/'], ['Z.ai', 'https://z.ai/'],
 ];
-const FOLDER = 'src/site/static/icons';
+const FOLDER = 'src/site/public/icons';
 const LIST = 'src/site/icons.json';
 const SIZE = 96;
 /** These fill their square to the edge but have no background of their own. */
