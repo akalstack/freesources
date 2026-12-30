@@ -1,0 +1,9 @@
+---
+import { PROJECT } from '../../core/config.ts';
+import { AgentsPage } from '../components/agents-page.tsx';
+import Page from '../layouts/Page.astro';
+---
+<Page path="agents/" title={`Free tier lookup for AI agents: skill and MCP server | ${PROJECT.displayName}`} description="Let Claude Code, Codex, Cursor and other agents look up free tiers with exact limits, official sources and check dates. No account or key.">
+  <AgentsPage />
+  <script>import '../scripts/copy.ts'; import '../scripts/tabs.ts';</script>
+</Page>

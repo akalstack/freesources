@@ -1,0 +1,9 @@
+---
+import { PROJECT } from '../../core/config.ts';
+import { ChecksPage } from '../components/checks-page.tsx';
+import Page from '../layouts/Page.astro';
+import { site } from '../lib/site.ts';
+---
+<Page path="checks/" title={`How we check free tier limits | ${PROJECT.displayName}`} description="Every limit links to an official page, is checked by a weekly script, and is marked when the check is out of date. Numbers are never guessed.">
+  <ChecksPage site={site} />
+</Page>

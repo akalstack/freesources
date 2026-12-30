@@ -1,7 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/server';
 import { serveStdio } from '@modelcontextprotocol/server/stdio';
 import * as z from 'zod/v4';
-import manifest from '../../package.json';
+import { version } from '../../package.json';
 import { CATEGORY_IDS, KIND_IDS, PROJECT } from '../core/config.ts';
 import { Service } from '../core/service.ts';
 
@@ -16,7 +16,7 @@ const annotations = { readOnlyHint: true, openWorldHint: true };
 const answer = async (work: Promise<Record<string, unknown>>) => ({ content: [{ type: 'text' as const, text: JSON.stringify(await work) }] });
 
 function createServer(): McpServer {
-  const server = new McpServer({ name: PROJECT.name, title: PROJECT.displayName, version: manifest.version }, { instructions: INSTRUCTIONS });
+  const server = new McpServer({ name: PROJECT.name, title: PROJECT.displayName, version }, { instructions: INSTRUCTIONS });
 
   server.registerTool('find_free_offer', {
     title: 'Find a free offer by need',

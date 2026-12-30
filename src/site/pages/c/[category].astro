@@ -1,0 +1,13 @@
+---
+import { CATEGORIES, PROJECT, type CategoryId } from '../../../core/config.ts';
+import { CategoryPage } from '../../components/category-page.tsx';
+import Page from '../../layouts/Page.astro';
+import { cut, inCategory, site } from '../../lib/site.ts';
+
+export const getStaticPaths = () => site.categories.map((c) => ({ params: { category: c.id } }));
+const id = Astro.params.category as CategoryId;
+const label = CATEGORIES[id];
+---
+<Page path={`c/${id}/`} title={`Free ${label}: limits compared | ${PROJECT.displayName}`} description={cut(`Free tiers and credits for ${label}: ${inCategory(site.offers, id).slice(0, 6).map((o) => o.name).join(', ')}. Exact limits with official sources.`, 158)}>
+  <CategoryPage site={site} id={id} />
+</Page>

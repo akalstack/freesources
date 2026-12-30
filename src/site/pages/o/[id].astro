@@ -1,0 +1,15 @@
+---
+import { PROJECT } from '../../../core/config.ts';
+import { CARD, headline, limitLine } from '../../../core/view.ts';
+import { OfferPage } from '../../components/offer-page.tsx';
+import Page from '../../layouts/Page.astro';
+import { cut, day, site } from '../../lib/site.ts';
+
+export const getStaticPaths = () => site.offers.map((offer) => ({ params: { id: offer.id }, props: { offer } }));
+const { offer: o } = Astro.props;
+const first = headline(o).map((l) => `${limitLine(l)} (${l.metric.toLowerCase()})`).join(', ');
+---
+<Page path={`o/${o.id}/`} title={`${o.name}: free limits | ${PROJECT.displayName}`} description={cut(`${o.summary} ${first}. ${CARD[o.card.value]}. Checked ${day(o.checkedAt)}.`, 158)}>
+  <OfferPage offer={o} site={site} />
+  <script>import '../../scripts/copy.ts';</script>
+</Page>

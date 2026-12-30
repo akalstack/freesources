@@ -10,3 +10,5 @@ export const HEADERS: Record<string, Record<string, string>> = {
   '/data/*': { 'Access-Control-Allow-Origin': '*' },
   '/llms.txt': { 'Access-Control-Allow-Origin': '*', 'Content-Type': 'text/plain; charset=utf-8' },
 };
+
+export const headersFile = () => Object.entries(HEADERS).map(([path, headers]) => `${path}\n${Object.entries(headers).map(([k, v]) => `  ${k}: ${v}`).join('\n')}\n`).join('\n');

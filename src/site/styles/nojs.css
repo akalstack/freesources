@@ -1,0 +1,6 @@
+/* Loaded only when scripts are off: hide the controls that need them and show the plain version. */
+.needs-js { display: none !important; }
+.without-js { display: block !important; }
+/* In Tailwind's own layer, because its rule for [hidden] is there and marked important. */
+@layer theme, base, components, utilities;
+@layer base { [role=tabpanel][hidden][hidden] { display: grid !important; } }

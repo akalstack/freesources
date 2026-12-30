@@ -1,0 +1,14 @@
+---
+import { toEntry } from '../../core/search.ts';
+import { HomePage } from '../components/home-page.tsx';
+import Page from '../layouts/Page.astro';
+import { site } from '../lib/site.ts';
+
+// The search reads this in the browser. "<" is escaped so no text can end the script element.
+const index = JSON.stringify(site.offers.map(toEntry)).replace(/</g, '\\u003c');
+---
+<Page path="" title="Freesources: free tiers and free credits with real limits" description={`${site.offers.length} free tiers and free credits for people and AI agents: AI models, hosting, databases, storage and more. Exact limits, official sources, and whether you need a card.`}>
+  <HomePage site={site} />
+  <script is:inline type="application/json" id="index" set:html={index} />
+  <script>import '../scripts/browse.ts';</script>
+</Page>

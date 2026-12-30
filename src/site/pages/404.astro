@@ -1,0 +1,13 @@
+---
+import { PROJECT } from '../../core/config.ts';
+import { CategoryLinks } from '../components/category-links.tsx';
+import { SearchBox } from '../components/search-box.tsx';
+import { Button } from '../components/ui/button.tsx';
+import Page from '../layouts/Page.astro';
+import { site } from '../lib/site.ts';
+---
+<Page path="404.html" title={`Page not found | ${PROJECT.displayName}`} description="This page does not exist." index={false}>
+  <div class="grid gap-2.5"><h1>Page not found</h1><p class="max-w-[64ch] text-muted-foreground sm:text-lg">The offer may have been renamed, or it ended. Search for it, or <a class="link" href="/">see all offers</a>.</p></div>
+  <form class="needs-js flex max-w-2xl gap-2.5" role="search" action="/"><SearchBox required /><Button type="submit" className="h-12 pointer-fine:h-11">Search</Button></form>
+  <nav aria-labelledby="cats" class="max-w-4xl"><h2 id="cats" class="mb-2 text-lg">Categories</h2><CategoryLinks categories={site.categories} /></nav>
+</Page>
